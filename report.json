@@ -1,7 +1,7 @@
 {
   "schema_version": 12,
   "shell_watch": {
-    "matched_requests": 3965,
+    "matched_requests": 3981,
     "cases": {
       "ruby2shell": {
         "name": "Ruby2Shell",
@@ -190,10 +190,10 @@
         "reference": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-52p2-r8wf-jcrf",
         "mode": "signal",
         "criteria": "\u6a19\u6e96\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3078\u306e POST \u3092\u96c6\u8a08\u3002\u672c\u6587\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u306b id\u30fbname \u5c5e\u6027\u4ed8\u304d\u306e HTML \u8981\u7d20\u304c\u3042\u308b\u5165\u529b\u306f\u8981\u8abf\u67fb\u3002\u53cd\u6620\u30fb\u5b9f\u884c\u306f\u672a\u78ba\u8a8d\u3067\u3059\u3002",
-        "surface_requests": 3963,
+        "surface_requests": 3979,
         "indicator_requests": 2,
         "first_seen": "2026-11-04T15:32:32+00:00",
-        "last_seen": "2026-11-29T01:25:49+00:00"
+        "last_seen": "2026-11-29T02:14:39+00:00"
       },
       "kindarails2shell": {
         "name": "KindaRails2Shell",
@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-11-29T01:46:41+00:00",
+  "generated_utc": "2026-11-29T02:46:59+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7283,18 +7283,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 567498,
+    "classified_requests": 567547,
     "iot_requests": 1482,
     "unclassified_requests": 897,
-    "routine_requests": 26909,
-    "excluded_checks": 5739
+    "routine_requests": 26924,
+    "excluded_checks": 5751
   },
   "counts": {
     "commands": 1305788,
-    "login_attempts": 1710240,
-    "login_successes": 141347,
-    "ssh_connections": 1981125,
-    "web_requests": 596786
+    "login_attempts": 1711828,
+    "login_successes": 141415,
+    "ssh_connections": 1983937,
+    "web_requests": 596850
   },
   "daily": [
     {
@@ -7459,8 +7459,8 @@
     },
     {
       "date": "2026-11-29",
-      "ssh_connections": 29457,
-      "web_requests": 1991
+      "ssh_connections": 32269,
+      "web_requests": 2055
     }
   ],
   "http_requests": [
@@ -7468,17 +7468,17 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 11015,
+      "count": 11026,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-11-29T01:25:20+00:00"
+      "last_seen": "2026-11-29T02:25:54+00:00"
     },
     {
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
       "status": 404,
-      "count": 1994,
+      "count": 2002,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-11-29T01:25:50+00:00"
+      "last_seen": "2026-11-29T02:14:39+00:00"
     },
     {
       "method": "POST",
@@ -7516,9 +7516,9 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 801,
+      "count": 803,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-11-28T22:22:18+00:00"
+      "last_seen": "2026-11-29T02:25:53+00:00"
     },
     {
       "method": "CONNECT",
@@ -8170,6 +8170,22 @@
     },
     {
       "method": "GET",
+      "path": "/aab8",
+      "status": 404,
+      "count": 45,
+      "first_seen": "2026-11-02T10:08:07+00:00",
+      "last_seen": "2026-11-29T02:00:26+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/cdn-cgi/trace",
+      "status": 404,
+      "count": 45,
+      "first_seen": "2026-11-04T02:12:20+00:00",
+      "last_seen": "2026-11-29T01:50:11+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/index.php?param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]",
       "status": 404,
       "count": 45,
@@ -8186,14 +8202,6 @@
     },
     {
       "method": "GET",
-      "path": "/aab8",
-      "status": 404,
-      "count": 44,
-      "first_seen": "2026-11-02T10:08:07+00:00",
-      "last_seen": "2026-11-28T22:16:31+00:00"
-    },
-    {
-      "method": "GET",
       "path": "/.gitconfig",
       "status": 404,
       "count": 44,
@@ -8207,14 +8215,6 @@
       "count": 44,
       "first_seen": "2026-11-06T12:08:40+00:00",
       "last_seen": "2026-11-22T07:52:06+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/cdn-cgi/trace",
-      "status": 404,
-      "count": 43,
-      "first_seen": "2026-11-04T02:12:20+00:00",
-      "last_seen": "2026-11-28T01:50:00+00:00"
     },
     {
       "method": "GET",
@@ -14622,41 +14622,41 @@
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/xmlrpc.php",
-      "count": 392264,
+      "count": 392272,
       "first_seen": "2026-10-29T19:45:21+00:00",
-      "last_seen": "2026-11-29T01:25:51+00:00"
+      "last_seen": "2026-11-29T02:14:41+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/wp-login.php",
-      "count": 3965,
+      "count": 3981,
       "first_seen": "2026-11-04T15:32:32+00:00",
-      "last_seen": "2026-11-29T01:25:49+00:00"
+      "last_seen": "2026-11-29T02:14:39+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 3448,
+      "count": 3451,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-11-29T00:58:43+00:00"
+      "last_seen": "2026-11-29T02:04:44+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
-      "count": 2016,
+      "count": 2024,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-11-29T01:25:50+00:00"
+      "last_seen": "2026-11-29T02:14:39+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-login.php",
-      "count": 1900,
+      "count": 1908,
       "first_seen": "2026-10-29T16:51:16+00:00",
-      "last_seen": "2026-11-29T01:25:48+00:00"
+      "last_seen": "2026-11-29T02:14:39+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -14710,17 +14710,17 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1033,
+      "count": 1035,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-11-28T23:37:06+00:00"
+      "last_seen": "2026-11-29T01:44:41+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1033,
+      "count": 1035,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-11-28T23:37:06+00:00"
+      "last_seen": "2026-11-29T01:44:41+00:00"
     },
     {
       "rule_id": "hikvision-probe",
@@ -16339,6 +16339,14 @@
       "last_seen": "2026-11-28T07:33:48+00:00"
     },
     {
+      "rule_id": "nov03-unidentified-path",
+      "method": "GET",
+      "path": "/aab8",
+      "count": 56,
+      "first_seen": "2026-11-02T10:08:07+00:00",
+      "last_seen": "2026-11-29T02:00:26+00:00"
+    },
+    {
       "rule_id": "nov05-wordpress-author-probe",
       "method": "GET",
       "path": "/?param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]",
@@ -16369,14 +16377,6 @@
       "count": 55,
       "first_seen": "2026-10-30T14:15:05+00:00",
       "last_seen": "2026-11-27T14:02:12+00:00"
-    },
-    {
-      "rule_id": "nov03-unidentified-path",
-      "method": "GET",
-      "path": "/aab8",
-      "count": 55,
-      "first_seen": "2026-11-02T10:08:07+00:00",
-      "last_seen": "2026-11-28T22:16:31+00:00"
     },
     {
       "rule_id": "wordpress-probe",
@@ -16619,6 +16619,14 @@
       "last_seen": "2026-11-22T07:52:06+00:00"
     },
     {
+      "rule_id": "nov03-product-fingerprint",
+      "method": "GET",
+      "path": "/cdn-cgi/trace",
+      "count": 51,
+      "first_seen": "2026-11-04T02:12:20+00:00",
+      "last_seen": "2026-11-29T01:50:11+00:00"
+    },
+    {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-json/wpml/tm/v1/languages",
@@ -16641,14 +16649,6 @@
       "count": 50,
       "first_seen": "2026-11-06T12:08:42+00:00",
       "last_seen": "2026-11-22T07:52:05+00:00"
-    },
-    {
-      "rule_id": "nov03-product-fingerprint",
-      "method": "GET",
-      "path": "/cdn-cgi/trace",
-      "count": 49,
-      "first_seen": "2026-11-04T02:12:20+00:00",
-      "last_seen": "2026-11-28T01:50:00+00:00"
     },
     {
       "rule_id": "nov03-product-fingerprint",
@@ -21774,7 +21774,7 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 109608,
+    "web_bodies_skipped": 109631,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
