@@ -1,7 +1,7 @@
 {
   "schema_version": 12,
   "shell_watch": {
-    "matched_requests": 4461,
+    "matched_requests": 4462,
     "cases": {
       "ruby2shell": {
         "name": "Ruby2Shell",
@@ -191,9 +191,9 @@
         "mode": "signal",
         "criteria": "\u6a19\u6e96\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3078\u306e POST \u3092\u96c6\u8a08\u3002\u672c\u6587\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u306b id\u30fbname \u5c5e\u6027\u4ed8\u304d\u306e HTML \u8981\u7d20\u304c\u3042\u308b\u5165\u529b\u306f\u8981\u8abf\u67fb\u3002\u53cd\u6620\u30fb\u5b9f\u884c\u306f\u672a\u78ba\u8a8d\u3067\u3059\u3002",
         "surface_requests": 4459,
-        "indicator_requests": 2,
+        "indicator_requests": 3,
         "first_seen": "2026-11-04T15:32:32+00:00",
-        "last_seen": "2026-11-30T03:22:20+00:00"
+        "last_seen": "2026-12-01T15:39:51+00:00"
       },
       "kindarails2shell": {
         "name": "KindaRails2Shell",
@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-01T15:44:59+00:00",
+  "generated_utc": "2026-12-01T16:45:13+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -6921,18 +6921,18 @@
       "unlisted_requests": 0
     },
     "xss2shell": {
-      "requests": 2,
+      "requests": 3,
       "first_seen": "2026-11-19T22:11:33+00:00",
-      "last_seen": "2026-11-21T16:20:29+00:00",
+      "last_seen": "2026-12-01T15:39:51+00:00",
       "responses": [
         {
           "status": 401,
-          "count": 2
+          "count": 3
         }
       ],
       "unknown_responses": 0,
       "signals": {
-        "login_markup": 2
+        "login_markup": 3
       },
       "request_details": [
         {
@@ -6943,17 +6943,17 @@
           "content_encoding": "",
           "body_format": "form",
           "body_fields": [],
-          "count": 2,
+          "count": 3,
           "first_seen": "2026-11-19T22:11:33+00:00",
-          "last_seen": "2026-11-21T16:20:29+00:00"
+          "last_seen": "2026-12-01T15:39:51+00:00"
         }
       ],
       "unlisted_requests": 0
     },
     "php2shell": {
-      "requests": 161,
+      "requests": 162,
       "first_seen": "2026-10-29T16:51:14+00:00",
-      "last_seen": "2026-11-30T09:28:22+00:00",
+      "last_seen": "2026-12-01T15:39:59+00:00",
       "responses": [
         {
           "status": 200,
@@ -6965,7 +6965,7 @@
         },
         {
           "status": 404,
-          "count": 85
+          "count": 86
         },
         {
           "status": 405,
@@ -6983,7 +6983,7 @@
       "unknown_responses": 0,
       "signals": {
         "related_endpoint": 56,
-        "session_input": 108,
+        "session_input": 109,
         "field_pressure": 0
       },
       "request_details": [
@@ -7029,9 +7029,9 @@
               "value": "[REDACTED]"
             }
           ],
-          "count": 85,
+          "count": 86,
           "first_seen": "2026-10-30T16:06:40+00:00",
-          "last_seen": "2026-11-29T17:52:03+00:00"
+          "last_seen": "2026-12-01T15:39:59+00:00"
         },
         {
           "method": "GET",
@@ -7264,16 +7264,16 @@
       "unlisted_requests": 0
     },
     "ssh_environment": {
-      "sessions": 678,
+      "sessions": 681,
       "upload_sessions": 335,
       "first_seen": "2026-10-28T15:30:11+00:00",
-      "last_seen": "2026-12-01T06:48:38+00:00",
+      "last_seen": "2026-12-01T16:24:34+00:00",
       "signals": {
-        "arithmetic": 678,
-        "pid": 678,
-        "function": 678,
-        "positional": 678,
-        "control": 678
+        "arithmetic": 681,
+        "pid": 681,
+        "function": 681,
+        "positional": 681,
+        "control": 681
       },
       "limited": false
     }
@@ -7283,18 +7283,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 582991,
-    "iot_requests": 1602,
-    "unclassified_requests": 1600,
-    "routine_requests": 29121,
-    "excluded_checks": 6527
+    "classified_requests": 584086,
+    "iot_requests": 1607,
+    "unclassified_requests": 1601,
+    "routine_requests": 29153,
+    "excluded_checks": 6539
   },
   "counts": {
-    "commands": 1308240,
-    "login_attempts": 1770443,
-    "login_successes": 145246,
-    "ssh_connections": 2088066,
-    "web_requests": 615314
+    "commands": 1308495,
+    "login_attempts": 1771207,
+    "login_successes": 145294,
+    "ssh_connections": 2088866,
+    "web_requests": 616447
   },
   "daily": [
     {
@@ -7474,8 +7474,8 @@
     },
     {
       "date": "2026-12-02",
-      "ssh_connections": 373,
-      "web_requests": 16
+      "ssh_connections": 1173,
+      "web_requests": 1149
     }
   ],
   "http_requests": [
@@ -7483,9 +7483,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 12113,
+      "count": 12129,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-01T15:20:01+00:00"
+      "last_seen": "2026-12-01T16:28:25+00:00"
     },
     {
       "method": "GET",
@@ -7507,17 +7507,17 @@
       "method": "GET",
       "path": "/?param=[REDACTED]",
       "status": 200,
-      "count": 1443,
+      "count": 1445,
       "first_seen": "2026-10-29T15:45:11+00:00",
-      "last_seen": "2026-12-01T13:42:40+00:00"
+      "last_seen": "2026-12-01T15:40:09+00:00"
     },
     {
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 941,
+      "count": 942,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-01T13:44:06+00:00"
+      "last_seen": "2026-12-01T15:54:20+00:00"
     },
     {
       "method": "GET",
@@ -7747,9 +7747,9 @@
       "method": "POST",
       "path": "/bitsight/internet_census/probe",
       "status": 404,
-      "count": 85,
+      "count": 86,
       "first_seen": "2026-10-30T16:06:40+00:00",
-      "last_seen": "2026-11-29T17:52:03+00:00"
+      "last_seen": "2026-12-01T15:39:59+00:00"
     },
     {
       "method": "GET",
@@ -7795,9 +7795,9 @@
       "method": "GET",
       "path": "/developmentserver/metadatauploader",
       "status": 404,
-      "count": 64,
+      "count": 65,
       "first_seen": "2026-10-29T02:31:54+00:00",
-      "last_seen": "2026-12-01T15:17:24+00:00"
+      "last_seen": "2026-12-01T16:29:03+00:00"
     },
     {
       "method": "GET",
@@ -13248,6 +13248,14 @@
       "last_seen": "2026-11-09T04:37:34+00:00"
     },
     {
+      "method": "GET",
+      "path": "/Telerik.Web.UI.WebResource.axd?param=[REDACTED]",
+      "status": 200,
+      "count": 3,
+      "first_seen": "2026-11-08T03:12:59+00:00",
+      "last_seen": "2026-12-01T15:38:27+00:00"
+    },
+    {
       "method": "POST",
       "path": "/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php",
       "status": 429,
@@ -13430,14 +13438,6 @@
       "count": 2,
       "first_seen": "2026-11-06T16:45:36+00:00",
       "last_seen": "2026-11-09T19:25:57+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/Telerik.Web.UI.WebResource.axd?param=[REDACTED]",
-      "status": 200,
-      "count": 2,
-      "first_seen": "2026-11-08T03:12:59+00:00",
-      "last_seen": "2026-11-21T16:19:27+00:00"
     },
     {
       "method": "POST",
@@ -14621,25 +14621,25 @@
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/xmlrpc.php",
-      "count": 399520,
+      "count": 400520,
       "first_seen": "2026-10-29T19:45:21+00:00",
-      "last_seen": "2026-12-01T13:47:32+00:00"
+      "last_seen": "2026-12-01T15:44:27+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/wp-login.php",
-      "count": 4461,
+      "count": 4462,
       "first_seen": "2026-11-04T15:32:32+00:00",
-      "last_seen": "2026-11-30T03:22:20+00:00"
+      "last_seen": "2026-12-01T15:39:51+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 3790,
+      "count": 3794,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-01T15:00:03+00:00"
+      "last_seen": "2026-12-01T15:49:35+00:00"
     },
     {
       "rule_id": "wordpress-probe",
@@ -14653,9 +14653,9 @@
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-login.php",
-      "count": 2160,
+      "count": 2161,
       "first_seen": "2026-10-29T16:51:16+00:00",
-      "last_seen": "2026-12-01T09:58:27+00:00"
+      "last_seen": "2026-12-01T16:05:33+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -14994,6 +14994,14 @@
       "last_seen": "2026-12-01T12:28:14+00:00"
     },
     {
+      "rule_id": "nov01-site-navigation",
+      "method": "GET",
+      "path": "/assets/site.js?param=[REDACTED]",
+      "count": 477,
+      "first_seen": "2026-11-01T13:48:45+00:00",
+      "last_seen": "2026-12-01T15:46:14+00:00"
+    },
+    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.development",
@@ -15016,14 +15024,6 @@
       "count": 476,
       "first_seen": "2026-10-29T16:46:23+00:00",
       "last_seen": "2026-12-01T12:59:17+00:00"
-    },
-    {
-      "rule_id": "nov01-site-navigation",
-      "method": "GET",
-      "path": "/assets/site.js?param=[REDACTED]",
-      "count": 476,
-      "first_seen": "2026-11-01T13:48:45+00:00",
-      "last_seen": "2026-12-01T13:27:35+00:00"
     },
     {
       "rule_id": "review-file-exposure",
@@ -15498,20 +15498,20 @@
       "last_seen": "2026-12-01T12:28:15+00:00"
     },
     {
+      "rule_id": "oct30-author-query",
+      "method": "GET",
+      "path": "/?param=[REDACTED]",
+      "count": 273,
+      "first_seen": "2026-10-29T19:45:20+00:00",
+      "last_seen": "2026-12-01T15:40:09+00:00"
+    },
+    {
       "rule_id": "review-debug-endpoint",
       "method": "GET",
       "path": "/telescope/requests",
       "count": 271,
       "first_seen": "2026-10-29T15:44:53+00:00",
       "last_seen": "2026-11-30T20:19:46+00:00"
-    },
-    {
-      "rule_id": "oct30-author-query",
-      "method": "GET",
-      "path": "/?param=[REDACTED]",
-      "count": 271,
-      "first_seen": "2026-10-29T19:45:20+00:00",
-      "last_seen": "2026-12-01T13:42:40+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16109,9 +16109,9 @@
       "rule_id": "web-php-session",
       "method": "POST",
       "path": "/bitsight/internet_census/probe",
-      "count": 85,
+      "count": 86,
       "first_seen": "2026-10-30T16:06:40+00:00",
-      "last_seen": "2026-11-29T17:52:03+00:00"
+      "last_seen": "2026-12-01T15:39:59+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -16170,20 +16170,20 @@
       "last_seen": "2026-12-01T09:43:45+00:00"
     },
     {
+      "rule_id": "sap-metadata-probe",
+      "method": "GET",
+      "path": "/developmentserver/metadatauploader",
+      "count": 72,
+      "first_seen": "2026-10-29T02:31:54+00:00",
+      "last_seen": "2026-12-01T16:29:03+00:00"
+    },
+    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/secrets.yaml",
       "count": 72,
       "first_seen": "2026-11-05T18:42:19+00:00",
       "last_seen": "2026-12-01T11:42:33+00:00"
-    },
-    {
-      "rule_id": "sap-metadata-probe",
-      "method": "GET",
-      "path": "/developmentserver/metadatauploader",
-      "count": 71,
-      "first_seen": "2026-10-29T02:31:54+00:00",
-      "last_seen": "2026-12-01T15:17:24+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -19970,6 +19970,14 @@
       "last_seen": "2026-11-25T18:32:57+00:00"
     },
     {
+      "rule_id": "telerik-rau-probe",
+      "method": "GET",
+      "path": "/Telerik.Web.UI.WebResource.axd?param=[REDACTED]",
+      "count": 5,
+      "first_seen": "2026-10-28T14:00:11+00:00",
+      "last_seen": "2026-12-01T15:38:27+00:00"
+    },
+    {
       "rule_id": "oct30-unidentified-path",
       "method": "GET",
       "path": "/[REDACTED]",
@@ -20008,14 +20016,6 @@
       "count": 5,
       "first_seen": "2026-11-24T09:29:28+00:00",
       "last_seen": "2026-11-25T00:13:57+00:00"
-    },
-    {
-      "rule_id": "telerik-rau-probe",
-      "method": "GET",
-      "path": "/Telerik.Web.UI.WebResource.axd?param=[REDACTED]",
-      "count": 4,
-      "first_seen": "2026-10-28T14:00:11+00:00",
-      "last_seen": "2026-11-21T16:19:27+00:00"
     },
     {
       "rule_id": "review-react2shell-unicode",
@@ -21757,12 +21757,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 55148,
+    "web_bodies_skipped": 56138,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 477
+    "pending_indicators": 478
   }
 }
