@@ -1,7 +1,7 @@
 {
   "schema_version": 12,
   "shell_watch": {
-    "matched_requests": 4500,
+    "matched_requests": 4508,
     "cases": {
       "ruby2shell": {
         "name": "Ruby2Shell",
@@ -190,10 +190,10 @@
         "reference": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-52p2-r8wf-jcrf",
         "mode": "signal",
         "criteria": "\u6a19\u6e96\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3078\u306e POST \u3092\u96c6\u8a08\u3002\u672c\u6587\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u306b id\u30fbname \u5c5e\u6027\u4ed8\u304d\u306e HTML \u8981\u7d20\u304c\u3042\u308b\u5165\u529b\u306f\u8981\u8abf\u67fb\u3002\u53cd\u6620\u30fb\u5b9f\u884c\u306f\u672a\u78ba\u8a8d\u3067\u3059\u3002",
-        "surface_requests": 4496,
+        "surface_requests": 4504,
         "indicator_requests": 4,
         "first_seen": "2026-11-04T15:32:32+00:00",
-        "last_seen": "2026-12-02T02:27:21+00:00"
+        "last_seen": "2026-12-02T04:22:51+00:00"
       },
       "kindarails2shell": {
         "name": "KindaRails2Shell",
@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-02T03:45:03+00:00",
+  "generated_utc": "2026-12-02T04:45:15+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7283,18 +7283,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 591856,
-    "iot_requests": 1614,
+    "classified_requests": 591880,
+    "iot_requests": 1615,
     "unclassified_requests": 2022,
-    "routine_requests": 29627,
-    "excluded_checks": 6677
+    "routine_requests": 29640,
+    "excluded_checks": 6690
   },
   "counts": {
-    "commands": 1309384,
-    "login_attempts": 1777447,
-    "login_successes": 145904,
-    "ssh_connections": 2097857,
-    "web_requests": 625119
+    "commands": 1309415,
+    "login_attempts": 1777923,
+    "login_successes": 145974,
+    "ssh_connections": 2098678,
+    "web_requests": 625157
   },
   "daily": [
     {
@@ -7474,8 +7474,8 @@
     },
     {
       "date": "2026-12-02",
-      "ssh_connections": 10164,
-      "web_requests": 9821
+      "ssh_connections": 10985,
+      "web_requests": 9859
     }
   ],
   "http_requests": [
@@ -7483,17 +7483,17 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 12315,
+      "count": 12325,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-02T03:28:38+00:00"
+      "last_seen": "2026-12-02T04:28:04+00:00"
     },
     {
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
       "status": 404,
-      "count": 2276,
+      "count": 2280,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-02T02:27:22+00:00"
+      "last_seen": "2026-12-02T04:22:52+00:00"
     },
     {
       "method": "POST",
@@ -7555,9 +7555,9 @@
       "method": "OPTIONS",
       "path": "/",
       "status": 204,
-      "count": 326,
+      "count": 327,
       "first_seen": "2026-10-29T08:27:37+00:00",
-      "last_seen": "2026-12-01T12:08:39+00:00"
+      "last_seen": "2026-12-02T03:50:13+00:00"
     },
     {
       "method": "GET",
@@ -7643,9 +7643,9 @@
       "method": "OTHER",
       "path": "/",
       "status": 501,
-      "count": 148,
+      "count": 149,
       "first_seen": "2026-10-29T08:27:38+00:00",
-      "last_seen": "2026-12-01T10:41:06+00:00"
+      "last_seen": "2026-12-02T03:50:15+00:00"
     },
     {
       "method": "POST",
@@ -8424,6 +8424,14 @@
       "last_seen": "2026-12-01T12:28:15+00:00"
     },
     {
+      "method": "PUT",
+      "path": "/SDK/webLanguage",
+      "status": 404,
+      "count": 38,
+      "first_seen": "2026-10-29T18:13:58+00:00",
+      "last_seen": "2026-12-02T04:13:26+00:00"
+    },
+    {
       "method": "GET",
       "path": "/sw.js",
       "status": 404,
@@ -8438,14 +8446,6 @@
       "count": 38,
       "first_seen": "2026-11-03T02:01:35+00:00",
       "last_seen": "2026-12-01T23:54:05+00:00"
-    },
-    {
-      "method": "PUT",
-      "path": "/SDK/webLanguage",
-      "status": 404,
-      "count": 37,
-      "first_seen": "2026-10-29T18:13:58+00:00",
-      "last_seen": "2026-11-30T00:23:26+00:00"
     },
     {
       "method": "POST",
@@ -14621,41 +14621,41 @@
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/xmlrpc.php",
-      "count": 405547,
+      "count": 405550,
       "first_seen": "2026-10-29T19:45:21+00:00",
-      "last_seen": "2026-12-02T02:14:28+00:00"
+      "last_seen": "2026-12-02T04:27:09+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/wp-login.php",
-      "count": 4500,
+      "count": 4508,
       "first_seen": "2026-11-04T15:32:32+00:00",
-      "last_seen": "2026-12-02T02:27:21+00:00"
+      "last_seen": "2026-12-02T04:22:51+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 3847,
+      "count": 3850,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-02T02:47:15+00:00"
+      "last_seen": "2026-12-02T04:10:42+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
-      "count": 2299,
+      "count": 2303,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-02T02:27:22+00:00"
+      "last_seen": "2026-12-02T04:22:52+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-login.php",
-      "count": 2179,
+      "count": 2183,
       "first_seen": "2026-10-29T16:51:16+00:00",
-      "last_seen": "2026-12-02T02:27:20+00:00"
+      "last_seen": "2026-12-02T04:22:51+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -17090,6 +17090,14 @@
       "last_seen": "2026-11-22T07:52:49+00:00"
     },
     {
+      "rule_id": "hikvision-probe",
+      "method": "PUT",
+      "path": "/SDK/webLanguage",
+      "count": 38,
+      "first_seen": "2026-10-29T18:13:58+00:00",
+      "last_seen": "2026-12-02T04:13:26+00:00"
+    },
+    {
       "rule_id": "nov03-api-schema-probe",
       "method": "GET",
       "path": "/swagger-ui.html",
@@ -17128,14 +17136,6 @@
       "count": 38,
       "first_seen": "2026-11-16T14:25:23+00:00",
       "last_seen": "2026-12-01T12:28:15+00:00"
-    },
-    {
-      "rule_id": "hikvision-probe",
-      "method": "PUT",
-      "path": "/SDK/webLanguage",
-      "count": 37,
-      "first_seen": "2026-10-29T18:13:58+00:00",
-      "last_seen": "2026-11-30T00:23:26+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -21757,7 +21757,7 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 57692,
+    "web_bodies_skipped": 56687,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
