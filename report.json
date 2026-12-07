@@ -1,7 +1,7 @@
 {
   "schema_version": 12,
   "shell_watch": {
-    "matched_requests": 5453,
+    "matched_requests": 5475,
     "cases": {
       "ruby2shell": {
         "name": "Ruby2Shell",
@@ -190,10 +190,10 @@
         "reference": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-52p2-r8wf-jcrf",
         "mode": "signal",
         "criteria": "\u6a19\u6e96\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3078\u306e POST \u3092\u96c6\u8a08\u3002\u672c\u6587\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u306b id\u30fbname \u5c5e\u6027\u4ed8\u304d\u306e HTML \u8981\u7d20\u304c\u3042\u308b\u5165\u529b\u306f\u8981\u8abf\u67fb\u3002\u53cd\u6620\u30fb\u5b9f\u884c\u306f\u672a\u78ba\u8a8d\u3067\u3059\u3002",
-        "surface_requests": 5449,
+        "surface_requests": 5471,
         "indicator_requests": 4,
         "first_seen": "2026-11-04T15:32:32+00:00",
-        "last_seen": "2026-12-06T23:25:57+00:00"
+        "last_seen": "2026-12-07T00:23:41+00:00"
       },
       "kindarails2shell": {
         "name": "KindaRails2Shell",
@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-07T00:00:57+00:00",
+  "generated_utc": "2026-12-07T01:02:14+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -294,13 +294,17 @@
   },
   "notable_activity": {
     "react2shell": {
-      "requests": 1501,
+      "requests": 1505,
       "first_seen": "2026-10-29T15:52:36+00:00",
-      "last_seen": "2026-12-06T07:20:38+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00",
       "responses": [
         {
           "status": 200,
           "count": 3
+        },
+        {
+          "status": 401,
+          "count": 1
         },
         {
           "status": 404,
@@ -308,7 +312,7 @@
         },
         {
           "status": 405,
-          "count": 1129
+          "count": 1132
         },
         {
           "status": 499,
@@ -321,7 +325,7 @@
       ],
       "unknown_responses": 0,
       "signals": {
-        "command": 1501,
+        "command": 1505,
         "download": 1,
         "cron_removal": 1
       },
@@ -409,9 +413,9 @@
               "value": "[]"
             }
           ],
-          "count": 338,
+          "count": 341,
           "first_seen": "2026-10-30T00:08:59+00:00",
-          "last_seen": "2026-12-06T07:20:38+00:00"
+          "last_seen": "2026-12-07T00:24:13+00:00"
         },
         {
           "method": "POST",
@@ -6217,6 +6221,51 @@
           "count": 1,
           "first_seen": "2026-11-19T11:00:09+00:00",
           "last_seen": "2026-11-19T11:00:09+00:00"
+        },
+        {
+          "method": "POST",
+          "path": "/login",
+          "query": [],
+          "status": 401,
+          "content_encoding": "",
+          "body_format": "multipart",
+          "body_fields": [
+            {
+              "name": "0.then",
+              "value": "$1:__proto__:then"
+            },
+            {
+              "name": "0.status",
+              "value": "resolved_model"
+            },
+            {
+              "name": "0.reason",
+              "value": "-1"
+            },
+            {
+              "name": "0.value",
+              "value": "{\"then\":\"$B1337\"}"
+            },
+            {
+              "name": "0._response._chunks",
+              "value": "$Q2"
+            },
+            {
+              "name": "0._response._formData.get",
+              "value": "$1:constructor:constructor"
+            },
+            {
+              "name": "1",
+              "value": "$@0"
+            },
+            {
+              "name": "2",
+              "value": "[]"
+            }
+          ],
+          "count": 1,
+          "first_seen": "2026-12-07T00:24:14+00:00",
+          "last_seen": "2026-12-07T00:24:14+00:00"
         }
       ],
       "unlisted_requests": 2
@@ -6951,13 +7000,13 @@
       "unlisted_requests": 0
     },
     "php2shell": {
-      "requests": 177,
+      "requests": 179,
       "first_seen": "2026-10-29T16:51:14+00:00",
-      "last_seen": "2026-12-05T13:20:44+00:00",
+      "last_seen": "2026-12-06T23:41:14+00:00",
       "responses": [
         {
           "status": 200,
-          "count": 57
+          "count": 58
         },
         {
           "status": 202,
@@ -6973,7 +7022,7 @@
         },
         {
           "status": 429,
-          "count": 6
+          "count": 7
         },
         {
           "status": 503,
@@ -6982,7 +7031,7 @@
       ],
       "unknown_responses": 0,
       "signals": {
-        "related_endpoint": 61,
+        "related_endpoint": 63,
         "session_input": 119,
         "field_pressure": 0
       },
@@ -7155,9 +7204,9 @@
           "content_encoding": "",
           "body_format": "none",
           "body_fields": [],
-          "count": 3,
+          "count": 4,
           "first_seen": "2026-11-25T20:44:00+00:00",
-          "last_seen": "2026-12-04T01:45:24+00:00"
+          "last_seen": "2026-12-06T23:41:14+00:00"
         },
         {
           "method": "GET",
@@ -7179,9 +7228,9 @@
           "content_encoding": "",
           "body_format": "none",
           "body_fields": [],
-          "count": 1,
+          "count": 2,
           "first_seen": "2026-12-04T01:45:24+00:00",
-          "last_seen": "2026-12-04T01:45:24+00:00"
+          "last_seen": "2026-12-06T23:41:14+00:00"
         }
       ],
       "unlisted_requests": 0
@@ -7276,16 +7325,16 @@
       "unlisted_requests": 0
     },
     "ssh_environment": {
-      "sessions": 761,
+      "sessions": 764,
       "upload_sessions": 335,
       "first_seen": "2026-10-28T15:30:11+00:00",
-      "last_seen": "2026-12-06T23:21:59+00:00",
+      "last_seen": "2026-12-06T23:59:02+00:00",
       "signals": {
-        "arithmetic": 761,
-        "pid": 761,
-        "function": 761,
-        "positional": 761,
-        "control": 761
+        "arithmetic": 764,
+        "pid": 764,
+        "function": 764,
+        "positional": 764,
+        "control": 764
       },
       "limited": false
     }
@@ -7295,18 +7344,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 754678,
+    "classified_requests": 755460,
     "iot_requests": 1740,
-    "unclassified_requests": 1576,
-    "routine_requests": 33418,
-    "excluded_checks": 8165
+    "unclassified_requests": 1651,
+    "routine_requests": 33461,
+    "excluded_checks": 8178
   },
   "counts": {
-    "commands": 1497916,
-    "login_attempts": 2220182,
-    "login_successes": 171026,
-    "ssh_connections": 2565554,
-    "web_requests": 791412
+    "commands": 1513579,
+    "login_attempts": 2247419,
+    "login_successes": 172539,
+    "ssh_connections": 2592832,
+    "web_requests": 792312
   },
   "daily": [
     {
@@ -7511,8 +7560,8 @@
     },
     {
       "date": "2026-12-07",
-      "ssh_connections": 147056,
-      "web_requests": 9971
+      "ssh_connections": 174334,
+      "web_requests": 10871
     }
   ],
   "http_requests": [
@@ -7520,25 +7569,25 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 14007,
+      "count": 14027,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-06T23:22:55+00:00"
+      "last_seen": "2026-12-07T00:27:14+00:00"
     },
     {
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
       "status": 404,
-      "count": 2773,
+      "count": 2784,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-06T23:25:57+00:00"
+      "last_seen": "2026-12-07T00:23:42+00:00"
     },
     {
       "method": "POST",
       "path": "/",
       "status": 405,
-      "count": 1971,
+      "count": 1976,
       "first_seen": "2026-10-30T00:08:59+00:00",
-      "last_seen": "2026-12-06T21:28:48+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "method": "GET",
@@ -7552,9 +7601,9 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 1079,
+      "count": 1082,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-06T21:59:08+00:00"
+      "last_seen": "2026-12-07T00:17:30+00:00"
     },
     {
       "method": "GET",
@@ -8350,27 +8399,27 @@
     },
     {
       "method": "GET",
-      "path": "/?url=[REDACTED]",
-      "status": 200,
-      "count": 46,
-      "first_seen": "2026-11-02T11:12:52+00:00",
-      "last_seen": "2026-12-03T15:48:06+00:00"
-    },
-    {
-      "method": "GET",
       "path": "/js/app.js",
       "status": 429,
-      "count": 46,
+      "count": 47,
       "first_seen": "2026-11-03T02:01:22+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "method": "GET",
       "path": "/secrets.env",
       "status": 429,
-      "count": 46,
+      "count": 47,
       "first_seen": "2026-11-06T12:06:12+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/?url=[REDACTED]",
+      "status": 200,
+      "count": 46,
+      "first_seen": "2026-11-02T11:12:52+00:00",
+      "last_seen": "2026-12-03T15:48:06+00:00"
     },
     {
       "method": "GET",
@@ -8502,6 +8551,14 @@
     },
     {
       "method": "GET",
+      "path": "/vendor/autoload.php",
+      "status": 429,
+      "count": 41,
+      "first_seen": "2026-11-06T12:06:05+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/azure-pipelines.yml",
       "status": 429,
       "count": 41,
@@ -8539,14 +8596,6 @@
       "count": 40,
       "first_seen": "2026-11-02T11:15:27+00:00",
       "last_seen": "2026-12-02T20:16:38+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/vendor/autoload.php",
-      "status": 429,
-      "count": 40,
-      "first_seen": "2026-11-06T12:06:05+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
     },
     {
       "method": "GET",
@@ -8766,6 +8815,14 @@
     },
     {
       "method": "GET",
+      "path": "/config.env",
+      "status": 429,
+      "count": 34,
+      "first_seen": "2026-11-05T06:32:36+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/application.yaml",
       "status": 404,
       "count": 34,
@@ -8814,6 +8871,14 @@
     },
     {
       "method": "GET",
+      "path": "/api/v1/config",
+      "status": 404,
+      "count": 33,
+      "first_seen": "2026-11-02T04:00:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/service-worker.js",
       "status": 404,
       "count": 33,
@@ -8827,14 +8892,6 @@
       "count": 33,
       "first_seen": "2026-11-03T02:01:34+00:00",
       "last_seen": "2026-12-06T19:20:38+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/config.env",
-      "status": 429,
-      "count": 33,
-      "first_seen": "2026-11-05T06:32:36+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
     },
     {
       "method": "GET",
@@ -8854,14 +8911,6 @@
     },
     {
       "method": "GET",
-      "path": "/api/v1/config",
-      "status": 404,
-      "count": 32,
-      "first_seen": "2026-11-02T04:00:24+00:00",
-      "last_seen": "2026-12-06T16:07:36+00:00"
-    },
-    {
-      "method": "GET",
       "path": "/.env.copy",
       "status": 429,
       "count": 32,
@@ -8875,6 +8924,14 @@
       "count": 32,
       "first_seen": "2026-11-09T16:06:00+00:00",
       "last_seen": "2026-12-06T06:35:42+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "status": 404,
+      "count": 31,
+      "first_seen": "2026-11-03T00:01:04+00:00",
+      "last_seen": "2026-12-06T23:41:19+00:00"
     },
     {
       "method": "GET",
@@ -8935,10 +8992,18 @@
     {
       "method": "GET",
       "path": "/v3/api-docs",
-      "status": 404,
+      "status": 429,
       "count": 30,
-      "first_seen": "2026-11-03T00:01:04+00:00",
-      "last_seen": "2026-12-05T19:22:57+00:00"
+      "first_seen": "2026-11-03T02:01:15+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/sendgrid.env",
+      "status": 429,
+      "count": 30,
+      "first_seen": "2026-11-05T06:32:37+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "method": "GET",
@@ -8990,19 +9055,11 @@
     },
     {
       "method": "GET",
-      "path": "/v3/api-docs",
+      "path": "/configuration.php.old",
       "status": 429,
       "count": 29,
-      "first_seen": "2026-11-03T02:01:15+00:00",
-      "last_seen": "2026-12-05T19:22:45+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/sendgrid.env",
-      "status": 429,
-      "count": 29,
-      "first_seen": "2026-11-05T06:32:37+00:00",
-      "last_seen": "2026-12-05T16:13:55+00:00"
+      "first_seen": "2026-11-06T12:06:17+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "method": "GET",
@@ -9059,14 +9116,6 @@
       "count": 28,
       "first_seen": "2026-11-06T09:42:53+00:00",
       "last_seen": "2026-11-30T08:19:09+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/configuration.php.old",
-      "status": 429,
-      "count": 28,
-      "first_seen": "2026-11-06T12:06:17+00:00",
-      "last_seen": "2026-12-06T16:07:34+00:00"
     },
     {
       "method": "GET",
@@ -9158,6 +9207,14 @@
     },
     {
       "method": "GET",
+      "path": "/swagger-ui.html",
+      "status": 429,
+      "count": 27,
+      "first_seen": "2026-11-03T00:01:04+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/server.php",
       "status": 404,
       "count": 27,
@@ -9227,14 +9284,6 @@
       "count": 26,
       "first_seen": "2026-11-02T04:56:01+00:00",
       "last_seen": "2026-12-05T16:14:04+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/swagger-ui.html",
-      "status": 429,
-      "count": 26,
-      "first_seen": "2026-11-03T00:01:04+00:00",
-      "last_seen": "2026-12-04T23:17:05+00:00"
     },
     {
       "method": "GET",
@@ -9414,6 +9463,14 @@
     },
     {
       "method": "GET",
+      "path": "/_ignition/health-check",
+      "status": 404,
+      "count": 24,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:13+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/horizon",
       "status": 429,
       "count": 24,
@@ -9470,6 +9527,14 @@
     },
     {
       "method": "GET",
+      "path": "/composer.lock",
+      "status": 404,
+      "count": 23,
+      "first_seen": "2026-11-05T18:42:20+00:00",
+      "last_seen": "2026-12-07T00:24:13+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/.config/gcloud/configurations/config_default",
       "status": 404,
       "count": 23,
@@ -9491,14 +9556,6 @@
       "count": 23,
       "first_seen": "2026-11-06T07:08:42+00:00",
       "last_seen": "2026-12-06T19:20:34+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/_ignition/health-check",
-      "status": 404,
-      "count": 23,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-02T06:28:48+00:00"
     },
     {
       "method": "GET",
@@ -9531,6 +9588,14 @@
       "count": 23,
       "first_seen": "2026-11-14T02:11:05+00:00",
       "last_seen": "2026-12-05T16:13:59+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/.hg/hgrc",
+      "status": 429,
+      "count": 23,
+      "first_seen": "2026-11-14T02:11:05+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "method": "POST",
@@ -9646,14 +9711,6 @@
     },
     {
       "method": "GET",
-      "path": "/composer.lock",
-      "status": 404,
-      "count": 22,
-      "first_seen": "2026-11-05T18:42:20+00:00",
-      "last_seen": "2026-12-03T11:54:11+00:00"
-    },
-    {
-      "method": "GET",
       "path": "/.zsh_history",
       "status": 404,
       "count": 22,
@@ -9675,6 +9732,22 @@
       "count": 22,
       "first_seen": "2026-11-06T03:14:22+00:00",
       "last_seen": "2026-11-28T05:27:39+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/Gemfile.lock",
+      "status": 429,
+      "count": 22,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/composer.lock",
+      "status": 429,
+      "count": 22,
+      "first_seen": "2026-11-06T12:06:17+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "method": "GET",
@@ -9726,6 +9799,14 @@
     },
     {
       "method": "GET",
+      "path": "/buildspec.yml",
+      "status": 429,
+      "count": 22,
+      "first_seen": "2026-11-08T18:41:08+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/config.ts",
       "status": 404,
       "count": 22,
@@ -9763,14 +9844,6 @@
       "count": 22,
       "first_seen": "2026-11-14T02:11:04+00:00",
       "last_seen": "2026-12-05T06:58:15+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/.hg/hgrc",
-      "status": 429,
-      "count": 22,
-      "first_seen": "2026-11-14T02:11:05+00:00",
-      "last_seen": "2026-11-30T20:19:44+00:00"
     },
     {
       "method": "GET",
@@ -9902,19 +9975,11 @@
     },
     {
       "method": "GET",
-      "path": "/Gemfile.lock",
+      "path": "/v2/api-docs",
       "status": 429,
       "count": 21,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-01T17:17:18+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/composer.lock",
-      "status": 429,
-      "count": 21,
-      "first_seen": "2026-11-06T12:06:17+00:00",
-      "last_seen": "2026-12-02T06:28:48+00:00"
+      "first_seen": "2026-11-06T12:06:20+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "method": "GET",
@@ -9955,14 +10020,6 @@
       "count": 21,
       "first_seen": "2026-11-06T14:49:39+00:00",
       "last_seen": "2026-11-22T07:53:00+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/buildspec.yml",
-      "status": 429,
-      "count": 21,
-      "first_seen": "2026-11-08T18:41:08+00:00",
-      "last_seen": "2026-12-05T16:13:59+00:00"
     },
     {
       "method": "GET",
@@ -10051,14 +10108,6 @@
       "count": 20,
       "first_seen": "2026-11-06T03:11:09+00:00",
       "last_seen": "2026-12-06T19:20:38+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/v2/api-docs",
-      "status": 429,
-      "count": 20,
-      "first_seen": "2026-11-06T12:06:20+00:00",
-      "last_seen": "2026-12-05T19:22:45+00:00"
     },
     {
       "method": "GET",
@@ -10222,6 +10271,14 @@
     },
     {
       "method": "GET",
+      "path": "/.env.2",
+      "status": 429,
+      "count": 19,
+      "first_seen": "2026-11-06T12:06:07+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/website/.env",
       "status": 404,
       "count": 19,
@@ -10235,6 +10292,14 @@
       "count": 19,
       "first_seen": "2026-11-06T12:06:11+00:00",
       "last_seen": "2026-11-24T15:57:33+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/wp-config.php.txt",
+      "status": 429,
+      "count": 19,
+      "first_seen": "2026-11-06T12:06:12+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "method": "GET",
@@ -10462,19 +10527,11 @@
     },
     {
       "method": "GET",
-      "path": "/.env.2",
+      "path": "/package-lock.json",
       "status": 429,
       "count": 18,
-      "first_seen": "2026-11-06T12:06:07+00:00",
-      "last_seen": "2026-12-05T16:14:00+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/wp-config.php.txt",
-      "status": 429,
-      "count": 18,
-      "first_seen": "2026-11-06T12:06:12+00:00",
-      "last_seen": "2026-12-05T06:58:13+00:00"
+      "first_seen": "2026-11-06T12:06:15+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "method": "GET",
@@ -10486,11 +10543,27 @@
     },
     {
       "method": "GET",
+      "path": "/yarn.lock",
+      "status": 429,
+      "count": 18,
+      "first_seen": "2026-11-06T12:06:17+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/docker-compose.production.yml",
       "status": 429,
       "count": 18,
       "first_seen": "2026-11-06T12:06:19+00:00",
       "last_seen": "2026-12-05T16:13:58+00:00"
+    },
+    {
+      "method": "GET",
+      "path": "/.config/gh/hosts.yml",
+      "status": 429,
+      "count": 18,
+      "first_seen": "2026-11-06T12:06:20+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "method": "GET",
@@ -10846,6 +10919,14 @@
     },
     {
       "method": "GET",
+      "path": "/.composer/auth.json",
+      "status": 404,
+      "count": 17,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:13+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/.env.db",
       "status": 404,
       "count": 17,
@@ -10854,11 +10935,11 @@
     },
     {
       "method": "GET",
-      "path": "/yarn.lock",
-      "status": 429,
+      "path": "/wp-config.php.backup",
+      "status": 404,
       "count": 17,
-      "first_seen": "2026-11-06T12:06:17+00:00",
-      "last_seen": "2026-12-03T11:54:10+00:00"
+      "first_seen": "2026-11-06T12:06:12+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "method": "GET",
@@ -10867,14 +10948,6 @@
       "count": 17,
       "first_seen": "2026-11-06T12:06:18+00:00",
       "last_seen": "2026-12-01T17:17:17+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/.config/gh/hosts.yml",
-      "status": 429,
-      "count": 17,
-      "first_seen": "2026-11-06T12:06:20+00:00",
-      "last_seen": "2026-12-04T13:46:37+00:00"
     },
     {
       "method": "GET",
@@ -11414,30 +11487,6 @@
     },
     {
       "method": "GET",
-      "path": "/appveyor.yml",
-      "status": 404,
-      "count": 16,
-      "first_seen": "2026-11-06T03:14:01+00:00",
-      "last_seen": "2026-12-04T23:17:06+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/ws-config.json",
-      "status": 404,
-      "count": 16,
-      "first_seen": "2026-11-06T03:14:01+00:00",
-      "last_seen": "2026-11-30T20:19:47+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/dump.sql.bak",
-      "status": 404,
-      "count": 16,
-      "first_seen": "2026-11-06T03:14:39+00:00",
-      "last_seen": "2026-11-27T13:48:34+00:00"
-    },
-    {
-      "method": "GET",
       "path": "/PHPUnit/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php",
       "status": 404,
       "count": 15,
@@ -11741,6 +11790,14 @@
       "last_seen": "2026-12-06T16:07:30+00:00"
     },
     {
+      "method": "POST",
+      "path": "/login",
+      "status": 401,
+      "count": 9,
+      "first_seen": "2026-11-19T08:45:27+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
       "method": "GET",
       "path": "/api/v1/api_key",
       "status": 404,
@@ -11779,14 +11836,6 @@
       "count": 8,
       "first_seen": "2026-11-03T00:04:34+00:00",
       "last_seen": "2026-12-03T16:18:27+00:00"
-    },
-    {
-      "method": "POST",
-      "path": "/login",
-      "status": 401,
-      "count": 8,
-      "first_seen": "2026-11-19T08:45:27+00:00",
-      "last_seen": "2026-11-24T18:05:25+00:00"
     },
     {
       "method": "GET",
@@ -14666,25 +14715,25 @@
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/xmlrpc.php",
-      "count": 535163,
+      "count": 535171,
       "first_seen": "2026-10-29T19:45:21+00:00",
-      "last_seen": "2026-12-06T22:56:31+00:00"
+      "last_seen": "2026-12-07T00:23:44+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/wp-login.php",
-      "count": 5453,
+      "count": 5475,
       "first_seen": "2026-11-04T15:32:32+00:00",
-      "last_seen": "2026-12-06T23:25:57+00:00"
+      "last_seen": "2026-12-07T00:23:41+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 4454,
+      "count": 4455,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-06T23:24:11+00:00"
+      "last_seen": "2026-12-06T23:57:57+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -14698,49 +14747,49 @@
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
-      "count": 2796,
+      "count": 2807,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-06T23:25:57+00:00"
+      "last_seen": "2026-12-07T00:23:42+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-login.php",
-      "count": 2669,
+      "count": 2680,
       "first_seen": "2026-10-29T16:51:16+00:00",
-      "last_seen": "2026-12-06T23:25:56+00:00"
+      "last_seen": "2026-12-07T00:23:40+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env",
-      "count": 2140,
+      "count": 2149,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T22:44:43+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env",
-      "count": 2140,
+      "count": 2149,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T22:44:43+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/config",
-      "count": 2093,
+      "count": 2099,
       "first_seen": "2026-10-28T18:07:13+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/config",
-      "count": 2093,
+      "count": 2099,
       "first_seen": "2026-10-28T18:07:13+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-product-probe",
@@ -14762,33 +14811,33 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1270,
+      "count": 1274,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1270,
+      "count": 1274,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.production",
-      "count": 1001,
+      "count": 1004,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.production",
-      "count": 1001,
+      "count": 1004,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "hikvision-probe",
@@ -14802,25 +14851,25 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.local",
-      "count": 977,
+      "count": 980,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.local",
-      "count": 977,
+      "count": 980,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "traffic-json-config",
       "method": "GET",
       "path": "/config.json",
-      "count": 957,
+      "count": 960,
       "first_seen": "2026-10-29T12:45:48+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
@@ -14842,105 +14891,105 @@
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/phpinfo.php",
-      "count": 778,
+      "count": 781,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-06T22:57:07+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.backup",
-      "count": 758,
+      "count": 761,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.backup",
-      "count": 758,
+      "count": 761,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.bak",
-      "count": 718,
+      "count": 723,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:48+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.bak",
-      "count": 718,
+      "count": 723,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:48+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "review-debug-endpoint",
       "method": "GET",
       "path": "/info.php",
-      "count": 703,
+      "count": 705,
       "first_seen": "2026-10-29T15:44:57+00:00",
-      "last_seen": "2026-12-06T19:20:30+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.old",
-      "count": 696,
+      "count": 698,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.old",
-      "count": 696,
+      "count": 698,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.old",
-      "count": 696,
+      "count": 698,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.aws/credentials",
-      "count": 665,
+      "count": 666,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.staging",
-      "count": 664,
+      "count": 666,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.staging",
-      "count": 664,
+      "count": 666,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.staging",
-      "count": 664,
+      "count": 666,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "traffic-jenkins-console",
@@ -14954,57 +15003,57 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 598,
+      "count": 599,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 598,
+      "count": 599,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 598,
+      "count": 599,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "rule_id": "web-product-probe",
       "method": "GET",
       "path": "/actuator/env",
-      "count": 597,
+      "count": 598,
       "first_seen": "2026-10-29T15:44:59+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.save",
-      "count": 590,
+      "count": 592,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.save",
-      "count": 590,
+      "count": 592,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.save",
-      "count": 590,
+      "count": 592,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "nov05-wordpress-author-probe",
@@ -15018,145 +15067,169 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/api/.env",
-      "count": 575,
+      "count": 576,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T19:20:35+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "nov01-site-navigation",
       "method": "GET",
       "path": "/assets/site.js?param=[REDACTED]",
-      "count": 565,
+      "count": 567,
       "first_seen": "2026-11-01T13:48:45+00:00",
-      "last_seen": "2026-12-06T23:07:34+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/credentials.json",
-      "count": 561,
+      "count": 562,
       "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.prod",
-      "count": 553,
+      "count": 555,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:50+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.prod",
-      "count": 553,
+      "count": 555,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:50+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.development",
-      "count": 549,
+      "count": 550,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.development",
-      "count": 549,
+      "count": 550,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.development",
-      "count": 549,
+      "count": 550,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.dev",
-      "count": 514,
+      "count": 516,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.dev",
-      "count": 514,
+      "count": 516,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/docker-compose.yml",
-      "count": 512,
+      "count": 514,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.test",
-      "count": 509,
+      "count": 511,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.test",
-      "count": 509,
+      "count": 511,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.test",
-      "count": 509,
+      "count": 511,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/backend/.env",
-      "count": 503,
+      "count": 504,
       "first_seen": "2026-10-30T06:31:31+00:00",
-      "last_seen": "2026-12-06T21:28:48+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/wp-config.php.bak",
-      "count": 490,
+      "count": 491,
       "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T21:29:01+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/wp-config.php",
-      "count": 484,
+      "count": 485,
       "first_seen": "2026-10-29T15:44:11+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/app/.env",
-      "count": 482,
+      "count": 484,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:28:50+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
+    },
+    {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/.env.example",
+      "count": 477,
+      "first_seen": "2026-10-29T16:46:23+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.env.example",
+      "count": 477,
+      "first_seen": "2026-10-29T16:46:23+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.env.example",
+      "count": 477,
+      "first_seen": "2026-10-29T16:46:23+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15167,44 +15240,20 @@
       "last_seen": "2026-12-06T19:20:34+00:00"
     },
     {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/.env.example",
-      "count": 476,
-      "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.env.example",
-      "count": 476,
-      "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.env.example",
-      "count": 476,
-      "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/.npmrc",
-      "count": 474,
+      "count": 476,
       "first_seen": "2026-10-29T15:44:09+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-php-diagnostic",
       "method": "GET",
       "path": "/_profiler/phpinfo",
-      "count": 468,
+      "count": 470,
       "first_seen": "2026-10-30T11:02:09+00:00",
-      "last_seen": "2026-12-06T07:21:07+00:00"
+      "last_seen": "2026-12-07T00:13:29+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15234,9 +15283,9 @@
       "rule_id": "review-react2shell",
       "method": "POST",
       "path": "/",
-      "count": 459,
+      "count": 462,
       "first_seen": "2026-10-30T00:08:59+00:00",
-      "last_seen": "2026-12-06T07:20:38+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-lfi",
@@ -15250,9 +15299,9 @@
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/config.php",
-      "count": 455,
+      "count": 457,
       "first_seen": "2026-10-29T15:44:09+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "review-debug-endpoint",
@@ -15263,28 +15312,28 @@
       "last_seen": "2026-12-06T12:38:15+00:00"
     },
     {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/index",
+      "count": 444,
+      "first_seen": "2026-10-29T22:09:28+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/index",
+      "count": 444,
+      "first_seen": "2026-10-29T22:09:28+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
+    },
+    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/config.js",
       "count": 444,
       "first_seen": "2026-10-30T00:13:41+00:00",
       "last_seen": "2026-12-06T19:20:34+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/index",
-      "count": 443,
-      "first_seen": "2026-10-29T22:09:28+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/index",
-      "count": 443,
-      "first_seen": "2026-10-29T22:09:28+00:00",
-      "last_seen": "2026-12-06T23:08:20+00:00"
     },
     {
       "rule_id": "traffic-acme-validation",
@@ -15346,73 +15395,73 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/appsettings.json",
-      "count": 384,
+      "count": 386,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:33+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/config/.env",
-      "count": 381,
+      "count": 383,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/config/.env",
-      "count": 381,
+      "count": 383,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/objects/info/packs",
-      "count": 378,
-      "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/objects/info/packs",
-      "count": 378,
-      "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/objects/info/packs",
-      "count": 378,
-      "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/.svn/wc.db",
-      "count": 377,
+      "count": 379,
       "first_seen": "2026-10-29T15:44:11+00:00",
-      "last_seen": "2026-12-06T19:20:26+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/objects/info/packs",
+      "count": 379,
+      "first_seen": "2026-10-29T22:09:31+00:00",
+      "last_seen": "2026-12-06T23:41:14+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/objects/info/packs",
+      "count": 379,
+      "first_seen": "2026-10-29T22:09:31+00:00",
+      "last_seen": "2026-12-06T23:41:14+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/objects/info/packs",
+      "count": 379,
+      "first_seen": "2026-10-29T22:09:31+00:00",
+      "last_seen": "2026-12-06T23:41:14+00:00"
     },
     {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/secrets.json",
-      "count": 376,
+      "count": 377,
       "first_seen": "2026-10-29T15:44:09+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/config.yml",
-      "count": 362,
+      "count": 363,
       "first_seen": "2026-10-29T22:08:21+00:00",
-      "last_seen": "2026-12-06T21:29:03+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15442,9 +15491,9 @@
       "rule_id": "review-debug-endpoint",
       "method": "GET",
       "path": "/server-status",
-      "count": 358,
+      "count": 359,
       "first_seen": "2026-10-29T15:44:34+00:00",
-      "last_seen": "2026-12-05T16:13:59+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15458,9 +15507,9 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.aws/config",
-      "count": 349,
+      "count": 350,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T19:20:37+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15474,9 +15523,9 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/settings.json",
-      "count": 344,
+      "count": 345,
       "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-06T23:41:19+00:00"
     },
     {
       "rule_id": "oct30-author-query",
@@ -15490,33 +15539,33 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.dist",
-      "count": 335,
+      "count": 337,
       "first_seen": "2026-10-29T22:08:19+00:00",
-      "last_seen": "2026-12-06T07:20:48+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.dist",
-      "count": 335,
+      "count": 337,
       "first_seen": "2026-10-29T22:08:19+00:00",
-      "last_seen": "2026-12-06T07:20:48+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.dist",
-      "count": 335,
+      "count": 337,
       "first_seen": "2026-10-29T22:08:19+00:00",
-      "last_seen": "2026-12-06T07:20:48+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-debug",
       "method": "GET",
       "path": "/phpinfo",
-      "count": 332,
+      "count": 333,
       "first_seen": "2026-10-30T01:22:02+00:00",
-      "last_seen": "2026-12-06T22:51:38+00:00"
+      "last_seen": "2026-12-07T00:13:24+00:00"
     },
     {
       "rule_id": "nov01-site-navigation",
@@ -15562,25 +15611,25 @@
       "rule_id": "oct30-debug",
       "method": "GET",
       "path": "/test.php",
-      "count": 323,
+      "count": 324,
       "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T19:20:31+00:00"
+      "last_seen": "2026-12-07T00:13:24+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.git-credentials",
-      "count": 315,
+      "count": 317,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:35+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/config.yaml",
-      "count": 315,
+      "count": 316,
       "first_seen": "2026-10-29T22:08:22+00:00",
-      "last_seen": "2026-12-06T21:29:02+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15687,6 +15736,14 @@
       "last_seen": "2026-12-05T13:05:32+00:00"
     },
     {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/settings.py",
+      "count": 300,
+      "first_seen": "2026-10-29T16:46:25+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/FETCH_HEAD",
@@ -15711,20 +15768,12 @@
       "last_seen": "2026-12-06T20:38:48+00:00"
     },
     {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/settings.py",
-      "count": 298,
-      "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
-    },
-    {
       "rule_id": "review-debug-endpoint",
       "method": "GET",
       "path": "/telescope/requests",
-      "count": 293,
+      "count": 295,
       "first_seen": "2026-10-29T15:44:53+00:00",
-      "last_seen": "2026-12-06T19:20:31+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15762,25 +15811,25 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/.env.production.local",
-      "count": 284,
+      "count": 286,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T08:07:44+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.production.local",
-      "count": 284,
+      "count": 286,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T08:07:44+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.production.local",
-      "count": 284,
+      "count": 286,
       "first_seen": "2026-10-29T16:46:23+00:00",
-      "last_seen": "2026-12-06T08:07:44+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15794,33 +15843,33 @@
       "rule_id": "oct30-build",
       "method": "GET",
       "path": "/.gitlab-ci.yml",
-      "count": 273,
+      "count": 274,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:37+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/web/.env",
-      "count": 271,
+      "count": 272,
       "first_seen": "2026-10-29T16:46:26+00:00",
-      "last_seen": "2026-12-06T19:20:36+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/web/.env",
-      "count": 271,
+      "count": 272,
       "first_seen": "2026-10-29T16:46:26+00:00",
-      "last_seen": "2026-12-06T19:20:36+00:00"
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/server/.env",
-      "count": 271,
+      "count": 272,
       "first_seen": "2026-10-30T11:01:59+00:00",
-      "last_seen": "2026-12-06T19:20:31+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15834,9 +15883,9 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/env.js",
-      "count": 267,
+      "count": 268,
       "first_seen": "2026-10-29T22:08:35+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-06T23:41:14+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15861,6 +15910,22 @@
       "count": 264,
       "first_seen": "2026-10-29T15:44:41+00:00",
       "last_seen": "2026-12-03T23:22:51+00:00"
+    },
+    {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/terraform.tfstate",
+      "count": 262,
+      "first_seen": "2026-10-29T16:46:25+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.svn/entries",
+      "count": 261,
+      "first_seen": "2026-10-29T21:35:47+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -15895,28 +15960,12 @@
       "last_seen": "2026-12-03T23:23:23+00:00"
     },
     {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/terraform.tfstate",
-      "count": 260,
-      "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
-    },
-    {
       "rule_id": "nov05-wordpress-author-probe",
       "method": "GET",
       "path": "/?param=[REDACTED]&param=[REDACTED]&param=[REDACTED]",
       "count": 260,
       "first_seen": "2026-11-04T09:27:27+00:00",
       "last_seen": "2026-12-04T19:19:15+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.svn/entries",
-      "count": 259,
-      "first_seen": "2026-10-29T21:35:47+00:00",
-      "last_seen": "2026-12-06T19:20:26+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15927,6 +15976,30 @@
       "last_seen": "2026-12-06T19:20:35+00:00"
     },
     {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/admin/.env",
+      "count": 255,
+      "first_seen": "2026-10-29T16:46:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/admin/.env",
+      "count": 255,
+      "first_seen": "2026-10-29T16:46:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/src/.env",
+      "count": 255,
+      "first_seen": "2026-10-30T11:01:59+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "dec06-acymailing-entity-sqli",
       "method": "GET",
       "path": "/index.php?param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]&param=[REDACTED]",
@@ -15935,36 +16008,12 @@
       "last_seen": "2026-12-06T07:25:39+00:00"
     },
     {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/src/.env",
-      "count": 254,
-      "first_seen": "2026-10-30T11:01:59+00:00",
-      "last_seen": "2026-12-06T07:20:56+00:00"
-    },
-    {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/admin/.env",
-      "count": 253,
-      "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:03+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/admin/.env",
-      "count": 253,
-      "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:29:03+00:00"
-    },
-    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/wp-config.php~",
-      "count": 253,
+      "count": 254,
       "first_seen": "2026-10-29T23:36:34+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15983,100 +16032,100 @@
       "last_seen": "2026-12-05T13:18:51+00:00"
     },
     {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/refs/heads/production",
-      "count": 244,
-      "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/refs/heads/production",
-      "count": 244,
-      "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/refs/heads/production",
-      "count": 244,
-      "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/refs/heads/staging",
-      "count": 243,
-      "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/refs/heads/staging",
-      "count": 243,
-      "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/refs/heads/staging",
-      "count": 243,
-      "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/info/exclude",
-      "count": 243,
-      "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/info/exclude",
-      "count": 243,
-      "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/info/exclude",
-      "count": 243,
-      "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-06T20:38:46+00:00"
-    },
-    {
-      "rule_id": "oct30-build",
-      "method": "GET",
-      "path": "/.github/workflows/deploy.yml",
-      "count": 243,
-      "first_seen": "2026-10-30T17:08:55+00:00",
-      "last_seen": "2026-12-05T19:22:58+00:00"
-    },
-    {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/database.sql",
-      "count": 242,
+      "count": 244,
       "first_seen": "2026-10-29T15:44:09+00:00",
-      "last_seen": "2026-12-06T19:20:38+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/appsettings.Development.json",
-      "count": 242,
+      "count": 244,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/refs/heads/production",
+      "count": 244,
+      "first_seen": "2026-10-29T22:09:11+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/refs/heads/production",
+      "count": 244,
+      "first_seen": "2026-10-29T22:09:11+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/refs/heads/production",
+      "count": 244,
+      "first_seen": "2026-10-29T22:09:11+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/.github/workflows/deploy.yml",
+      "count": 244,
+      "first_seen": "2026-10-30T17:08:55+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
+    },
+    {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/refs/heads/staging",
+      "count": 243,
+      "first_seen": "2026-10-29T22:09:10+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/refs/heads/staging",
+      "count": 243,
+      "first_seen": "2026-10-29T22:09:10+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/refs/heads/staging",
+      "count": 243,
+      "first_seen": "2026-10-29T22:09:10+00:00",
+      "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/info/exclude",
+      "count": 243,
+      "first_seen": "2026-10-30T09:57:37+00:00",
+      "last_seen": "2026-12-06T20:38:46+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/info/exclude",
+      "count": 243,
+      "first_seen": "2026-10-30T09:57:37+00:00",
+      "last_seen": "2026-12-06T20:38:46+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/info/exclude",
+      "count": 243,
+      "first_seen": "2026-10-30T09:57:37+00:00",
+      "last_seen": "2026-12-06T20:38:46+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -16106,9 +16155,9 @@
       "rule_id": "oct30-debug",
       "method": "GET",
       "path": "/i.php",
-      "count": 239,
+      "count": 240,
       "first_seen": "2026-10-29T16:46:25+00:00",
-      "last_seen": "2026-12-06T07:21:00+00:00"
+      "last_seen": "2026-12-07T00:13:23+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16127,20 +16176,20 @@
       "last_seen": "2026-12-06T07:20:49+00:00"
     },
     {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/public/.env",
+      "count": 239,
+      "first_seen": "2026-10-30T11:01:58+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
       "rule_id": "review-discovery-page",
       "method": "GET",
       "path": "/login.action",
       "count": 238,
       "first_seen": "2026-10-29T15:44:37+00:00",
       "last_seen": "2026-12-03T23:22:46+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/public/.env",
-      "count": 237,
-      "first_seen": "2026-10-30T11:01:58+00:00",
-      "last_seen": "2026-12-06T21:28:57+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16218,9 +16267,9 @@
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/appsettings.Production.json",
-      "count": 230,
+      "count": 232,
       "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "wordpress-probe",
@@ -16234,25 +16283,25 @@
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/backup.sql",
-      "count": 225,
+      "count": 227,
       "first_seen": "2026-10-29T15:44:09+00:00",
-      "last_seen": "2026-12-06T19:20:38+00:00"
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/frontend/.env",
-      "count": 225,
+      "count": 227,
       "first_seen": "2026-10-30T11:01:59+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "oct30-php-diagnostic",
       "method": "GET",
       "path": "/admin/phpinfo.php",
-      "count": 222,
+      "count": 223,
       "first_seen": "2026-10-30T11:02:05+00:00",
-      "last_seen": "2026-12-06T07:21:02+00:00"
+      "last_seen": "2026-12-07T00:13:25+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -16277,6 +16326,38 @@
       "count": 221,
       "first_seen": "2026-10-30T09:57:39+00:00",
       "last_seen": "2026-12-06T20:38:48+00:00"
+    },
+    {
+      "rule_id": "review-file-exposure",
+      "method": "GET",
+      "path": "/dump.sql",
+      "count": 217,
+      "first_seen": "2026-10-29T15:44:09+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/.env.sample",
+      "count": 217,
+      "first_seen": "2026-10-29T16:46:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.env.sample",
+      "count": 217,
+      "first_seen": "2026-10-29T16:46:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.env.sample",
+      "count": 217,
+      "first_seen": "2026-10-29T16:46:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "mcp-probe",
@@ -16287,47 +16368,7 @@
       "last_seen": "2026-12-06T20:38:57+00:00"
     },
     {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/.env.sample",
-      "count": 216,
-      "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.env.sample",
-      "count": 216,
-      "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.env.sample",
-      "count": 216,
-      "first_seen": "2026-10-29T16:46:24+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
-    },
-    {
       "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/logs/refs/heads/production",
-      "count": 216,
-      "first_seen": "2026-10-30T09:57:38+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/logs/refs/heads/production",
-      "count": 216,
-      "first_seen": "2026-10-30T09:57:38+00:00",
-      "last_seen": "2026-12-06T20:38:48+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/logs/refs/heads/production",
       "count": 216,
@@ -16450,9 +16491,9 @@
       "rule_id": "nov14-unidentified-form",
       "method": "POST",
       "path": "/",
-      "count": 109,
+      "count": 110,
       "first_seen": "2026-11-02T15:08:57+00:00",
-      "last_seen": "2026-12-06T07:20:40+00:00"
+      "last_seen": "2026-12-07T00:13:22+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -16466,9 +16507,9 @@
       "rule_id": "nov01-config-file-probe",
       "method": "GET",
       "path": "/sendgrid.env",
-      "count": 99,
+      "count": 100,
       "first_seen": "2026-11-01T00:42:54+00:00",
-      "last_seen": "2026-12-05T16:13:55+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "web-php-session",
@@ -16535,20 +16576,20 @@
       "last_seen": "2026-12-06T06:35:43+00:00"
     },
     {
+      "rule_id": "nov02-js-asset-probe",
+      "method": "GET",
+      "path": "/js/app.js",
+      "count": 81,
+      "first_seen": "2026-11-03T00:01:16+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
+    },
+    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/environment.json",
       "count": 81,
       "first_seen": "2026-11-06T12:08:54+00:00",
       "last_seen": "2026-12-06T06:35:43+00:00"
-    },
-    {
-      "rule_id": "nov02-js-asset-probe",
-      "method": "GET",
-      "path": "/js/app.js",
-      "count": 80,
-      "first_seen": "2026-11-03T00:01:16+00:00",
-      "last_seen": "2026-12-06T16:07:21+00:00"
     },
     {
       "rule_id": "nov05-wordpress-author-probe",
@@ -16575,6 +16616,22 @@
       "last_seen": "2026-12-05T19:22:58+00:00"
     },
     {
+      "rule_id": "nov07-client-assets",
+      "method": "GET",
+      "path": "/_next/static/chunks/main.js.map",
+      "count": 76,
+      "first_seen": "2026-11-05T04:51:54+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
+      "path": "/secrets.env",
+      "count": 75,
+      "first_seen": "2026-11-06T07:08:42+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
       "rule_id": "nov03-product-fingerprint",
       "method": "GET",
       "path": "/api/health",
@@ -16599,28 +16656,12 @@
       "last_seen": "2026-12-06T16:07:43+00:00"
     },
     {
-      "rule_id": "nov07-client-assets",
-      "method": "GET",
-      "path": "/_next/static/chunks/main.js.map",
-      "count": 74,
-      "first_seen": "2026-11-05T04:51:54+00:00",
-      "last_seen": "2026-11-27T06:51:02+00:00"
-    },
-    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/credentials.yaml",
       "count": 74,
       "first_seen": "2026-11-06T03:14:27+00:00",
       "last_seen": "2026-12-06T06:35:42+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
-      "path": "/secrets.env",
-      "count": 74,
-      "first_seen": "2026-11-06T07:08:42+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
     },
     {
       "rule_id": "nov10-flight-redirect-probe",
@@ -16759,6 +16800,14 @@
       "last_seen": "2026-12-04T19:19:15+00:00"
     },
     {
+      "rule_id": "oct30-file-config",
+      "method": "GET",
+      "path": "/config.env",
+      "count": 65,
+      "first_seen": "2026-11-01T15:00:49+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
       "rule_id": "nov03-product-fingerprint",
       "method": "GET",
       "path": "/cdn-cgi/trace",
@@ -16781,14 +16830,6 @@
       "count": 65,
       "first_seen": "2026-11-04T09:27:33+00:00",
       "last_seen": "2026-12-04T19:19:21+00:00"
-    },
-    {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/config.env",
-      "count": 64,
-      "first_seen": "2026-11-01T15:00:49+00:00",
-      "last_seen": "2026-12-06T19:20:34+00:00"
     },
     {
       "rule_id": "nov05-wordpress-author-probe",
@@ -16999,6 +17040,14 @@
       "last_seen": "2026-12-06T19:20:32+00:00"
     },
     {
+      "rule_id": "nov03-api-schema-probe",
+      "method": "GET",
+      "path": "/v3/api-docs",
+      "count": 61,
+      "first_seen": "2026-11-03T00:01:04+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.gitconfig",
@@ -17031,12 +17080,12 @@
       "last_seen": "2026-12-04T19:19:26+00:00"
     },
     {
-      "rule_id": "nov03-api-schema-probe",
+      "rule_id": "sensitive-file",
       "method": "GET",
-      "path": "/v3/api-docs",
-      "count": 59,
-      "first_seen": "2026-11-03T00:01:04+00:00",
-      "last_seen": "2026-12-05T19:22:57+00:00"
+      "path": "/.env.vault",
+      "count": 60,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov02-js-asset-probe",
@@ -17053,14 +17102,6 @@
       "count": 59,
       "first_seen": "2026-11-04T09:27:23+00:00",
       "last_seen": "2026-12-04T19:19:09+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.env.vault",
-      "count": 59,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-06T06:35:41+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -17135,6 +17176,14 @@
       "last_seen": "2026-12-06T18:45:46+00:00"
     },
     {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.hg/hgrc",
+      "count": 56,
+      "first_seen": "2026-11-06T12:06:06+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "oct30-owncloud-cve-2023-49103",
       "method": "GET",
       "path": "/owncloud/apps/graphapi/vendor/microsoft/microsoft-graph/tests/GetPhpInfo.php",
@@ -17151,12 +17200,12 @@
       "last_seen": "2026-12-06T19:20:32+00:00"
     },
     {
-      "rule_id": "oct30-repository",
+      "rule_id": "nov07-debug-interface",
       "method": "GET",
-      "path": "/.hg/hgrc",
+      "path": "/_ignition/health-check",
       "count": 55,
-      "first_seen": "2026-11-06T12:06:06+00:00",
-      "last_seen": "2026-12-05T16:13:54+00:00"
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:13+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -17175,12 +17224,12 @@
       "last_seen": "2026-12-05T16:13:58+00:00"
     },
     {
-      "rule_id": "nov07-debug-interface",
+      "rule_id": "nov03-api-schema-probe",
       "method": "GET",
-      "path": "/_ignition/health-check",
+      "path": "/swagger-ui.html",
       "count": 54,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-02T06:28:48+00:00"
+      "first_seen": "2026-11-03T00:01:04+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-php-diagnostic",
@@ -17189,14 +17238,6 @@
       "count": 53,
       "first_seen": "2026-11-02T08:21:50+00:00",
       "last_seen": "2026-12-05T19:22:47+00:00"
-    },
-    {
-      "rule_id": "nov03-api-schema-probe",
-      "method": "GET",
-      "path": "/swagger-ui.html",
-      "count": 53,
-      "first_seen": "2026-11-03T00:01:04+00:00",
-      "last_seen": "2026-12-05T19:22:57+00:00"
     },
     {
       "rule_id": "oct30-build",
@@ -17213,6 +17254,14 @@
       "count": 53,
       "first_seen": "2026-11-06T12:08:40+00:00",
       "last_seen": "2026-12-06T16:07:43+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/vendor/autoload.php",
+      "count": 52,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov02-js-asset-probe",
@@ -17247,12 +17296,12 @@
       "last_seen": "2026-12-05T19:23:01+00:00"
     },
     {
-      "rule_id": "oct30-build",
+      "rule_id": "nov03-api-schema-probe",
       "method": "GET",
-      "path": "/vendor/autoload.php",
+      "path": "/v2/api-docs",
       "count": 50,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-06T06:35:43+00:00"
+      "first_seen": "2026-11-03T00:01:03+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "nov07-client-assets",
@@ -17263,12 +17312,12 @@
       "last_seen": "2026-11-22T07:52:05+00:00"
     },
     {
-      "rule_id": "nov03-api-schema-probe",
+      "rule_id": "oct30-build",
       "method": "GET",
-      "path": "/v2/api-docs",
+      "path": "/buildspec.yml",
       "count": 49,
-      "first_seen": "2026-11-03T00:01:03+00:00",
-      "last_seen": "2026-12-05T19:22:57+00:00"
+      "first_seen": "2026-11-03T00:44:23+00:00",
+      "last_seen": "2026-12-06T23:41:15+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -17287,12 +17336,12 @@
       "last_seen": "2026-12-06T21:28:49+00:00"
     },
     {
-      "rule_id": "oct30-build",
+      "rule_id": "oct30-file-config",
       "method": "GET",
-      "path": "/buildspec.yml",
+      "path": "/api/v1/config",
       "count": 48,
-      "first_seen": "2026-11-03T00:44:23+00:00",
-      "last_seen": "2026-12-05T19:22:58+00:00"
+      "first_seen": "2026-11-02T04:00:24+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "oct30-build",
@@ -17309,14 +17358,6 @@
       "count": 48,
       "first_seen": "2026-11-09T16:06:00+00:00",
       "last_seen": "2026-12-06T06:35:42+00:00"
-    },
-    {
-      "rule_id": "oct30-file-config",
-      "method": "GET",
-      "path": "/api/v1/config",
-      "count": 47,
-      "first_seen": "2026-11-02T04:00:24+00:00",
-      "last_seen": "2026-12-06T19:20:38+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -17383,6 +17424,14 @@
       "last_seen": "2026-12-06T14:49:08+00:00"
     },
     {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.svn/format",
+      "count": 45,
+      "first_seen": "2026-11-05T14:52:16+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/api-keys.json",
@@ -17393,18 +17442,18 @@
     {
       "rule_id": "oct30-repository",
       "method": "GET",
-      "path": "/.svn/format",
-      "count": 44,
-      "first_seen": "2026-11-05T14:52:16+00:00",
-      "last_seen": "2026-11-27T06:51:02+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
       "path": "/.hg/store/requires",
       "count": 44,
       "first_seen": "2026-11-05T14:52:22+00:00",
       "last_seen": "2026-11-22T07:52:28+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/composer.lock",
+      "count": 44,
+      "first_seen": "2026-11-05T18:42:20+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov07-client-assets",
@@ -17453,14 +17502,6 @@
       "count": 42,
       "first_seen": "2026-11-03T00:01:06+00:00",
       "last_seen": "2026-12-05T19:22:46+00:00"
-    },
-    {
-      "rule_id": "oct30-build",
-      "method": "GET",
-      "path": "/composer.lock",
-      "count": 42,
-      "first_seen": "2026-11-05T18:42:20+00:00",
-      "last_seen": "2026-12-03T11:54:11+00:00"
     },
     {
       "rule_id": "nov07-client-assets",
@@ -17647,6 +17688,22 @@
       "last_seen": "2026-12-01T17:17:17+00:00"
     },
     {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
+      "path": "/configuration.php.old",
+      "count": 38,
+      "first_seen": "2026-11-06T12:06:17+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
+      "rule_id": "oct30-wordpress-config",
+      "method": "GET",
+      "path": "/wp-config.php.txt",
+      "count": 37,
+      "first_seen": "2026-11-02T21:37:01+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "oct30-build",
       "method": "GET",
       "path": "/appveyor.yml",
@@ -17665,14 +17722,6 @@
     {
       "rule_id": "nov07-config-file",
       "method": "GET",
-      "path": "/configuration.php.old",
-      "count": 37,
-      "first_seen": "2026-11-06T12:06:17+00:00",
-      "last_seen": "2026-12-06T19:20:37+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
       "path": "/.azure/azureProfile.json",
       "count": 37,
       "first_seen": "2026-11-13T00:18:07+00:00",
@@ -17685,14 +17734,6 @@
       "count": 36,
       "first_seen": "2026-11-02T08:22:13+00:00",
       "last_seen": "2026-12-05T16:14:05+00:00"
-    },
-    {
-      "rule_id": "oct30-wordpress-config",
-      "method": "GET",
-      "path": "/wp-config.php.txt",
-      "count": 36,
-      "first_seen": "2026-11-02T21:37:01+00:00",
-      "last_seen": "2026-12-05T16:13:57+00:00"
     },
     {
       "rule_id": "nov03-public-form-probe",
@@ -17709,6 +17750,14 @@
       "count": 36,
       "first_seen": "2026-11-03T00:01:04+00:00",
       "last_seen": "2026-12-05T19:22:48+00:00"
+    },
+    {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
+      "path": "/sites/default/settings.local.php",
+      "count": 36,
+      "first_seen": "2026-11-06T03:13:25+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -17761,14 +17810,6 @@
     {
       "rule_id": "nov07-config-file",
       "method": "GET",
-      "path": "/sites/default/settings.local.php",
-      "count": 35,
-      "first_seen": "2026-11-06T03:13:25+00:00",
-      "last_seen": "2026-12-06T19:20:37+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
       "path": "/.vault-token",
       "count": 35,
       "first_seen": "2026-11-06T12:06:18+00:00",
@@ -17813,6 +17854,22 @@
       "count": 34,
       "first_seen": "2026-11-03T00:01:15+00:00",
       "last_seen": "2026-12-05T19:22:49+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/package-lock.json",
+      "count": 34,
+      "first_seen": "2026-11-06T12:06:03+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/yarn.lock",
+      "count": 34,
+      "first_seen": "2026-11-06T12:06:03+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov07-client-assets",
@@ -17935,14 +17992,6 @@
       "last_seen": "2026-12-05T16:13:58+00:00"
     },
     {
-      "rule_id": "oct30-build",
-      "method": "GET",
-      "path": "/yarn.lock",
-      "count": 32,
-      "first_seen": "2026-11-06T12:06:03+00:00",
-      "last_seen": "2026-12-03T11:54:10+00:00"
-    },
-    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/instance/config.py",
@@ -17965,6 +18014,14 @@
       "count": 31,
       "first_seen": "2026-11-02T22:04:00+00:00",
       "last_seen": "2026-11-10T19:44:10+00:00"
+    },
+    {
+      "rule_id": "oct30-wordpress-config",
+      "method": "GET",
+      "path": "/wp-config.php.backup",
+      "count": 31,
+      "first_seen": "2026-11-06T12:06:12+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -18021,6 +18078,22 @@
       "count": 30,
       "first_seen": "2026-11-06T03:10:38+00:00",
       "last_seen": "2026-12-05T16:13:58+00:00"
+    },
+    {
+      "rule_id": "oct30-build",
+      "method": "GET",
+      "path": "/Gemfile.lock",
+      "count": 30,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/public/.git/HEAD",
+      "count": 30,
+      "first_seen": "2026-11-06T12:06:04+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -18087,20 +18160,12 @@
       "last_seen": "2026-12-04T13:46:37+00:00"
     },
     {
-      "rule_id": "oct30-build",
+      "rule_id": "nov07-config-file",
       "method": "GET",
-      "path": "/Gemfile.lock",
+      "path": "/.composer/auth.json",
       "count": 29,
       "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-12-03T11:53:50+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/public/.git/HEAD",
-      "count": 29,
-      "first_seen": "2026-11-06T12:06:04+00:00",
-      "last_seen": "2026-11-27T06:51:02+00:00"
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -18135,6 +18200,14 @@
       "last_seen": "2026-12-06T02:41:28+00:00"
     },
     {
+      "rule_id": "nov03-api-schema-probe",
+      "method": "GET",
+      "path": "/openapi.yaml",
+      "count": 28,
+      "first_seen": "2026-11-03T00:44:19+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
+    },
+    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/database.sqlite",
@@ -18149,6 +18222,14 @@
       "count": 28,
       "first_seen": "2026-11-03T00:44:22+00:00",
       "last_seen": "2026-12-05T19:22:58+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/website/.env",
+      "count": 28,
+      "first_seen": "2026-11-06T12:06:10+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -18183,14 +18264,6 @@
       "last_seen": "2026-12-05T19:22:50+00:00"
     },
     {
-      "rule_id": "nov03-api-schema-probe",
-      "method": "GET",
-      "path": "/openapi.yaml",
-      "count": 27,
-      "first_seen": "2026-11-03T00:44:19+00:00",
-      "last_seen": "2026-12-05T19:22:57+00:00"
-    },
-    {
       "rule_id": "web-product-probe",
       "method": "GET",
       "path": "/actuator/loggers",
@@ -18205,14 +18278,6 @@
       "count": 27,
       "first_seen": "2026-11-06T03:14:01+00:00",
       "last_seen": "2026-11-27T13:48:29+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/website/.env",
-      "count": 27,
-      "first_seen": "2026-11-06T12:06:10+00:00",
-      "last_seen": "2026-11-27T06:51:07+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -18305,6 +18370,14 @@
     {
       "rule_id": "nov07-config-file",
       "method": "GET",
+      "path": "/app/config/parameters.yml.dist",
+      "count": 26,
+      "first_seen": "2026-11-06T03:11:48+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
+    },
+    {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
       "path": "/sites/default/settings.php.bak",
       "count": 26,
       "first_seen": "2026-11-06T03:13:25+00:00",
@@ -18361,18 +18434,18 @@
     {
       "rule_id": "nov07-config-file",
       "method": "GET",
-      "path": "/app/config/parameters.yml.dist",
-      "count": 25,
-      "first_seen": "2026-11-06T03:11:48+00:00",
-      "last_seen": "2026-11-27T13:48:11+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
       "path": "/config/settings.yml",
       "count": 25,
       "first_seen": "2026-11-06T03:12:19+00:00",
       "last_seen": "2026-11-27T13:48:17+00:00"
+    },
+    {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
+      "path": "/.config/gh/hosts.yml",
+      "count": 25,
+      "first_seen": "2026-11-06T12:06:20+00:00",
+      "last_seen": "2026-12-07T00:24:15+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -18533,14 +18606,6 @@
       "count": 24,
       "first_seen": "2026-11-06T12:06:11+00:00",
       "last_seen": "2026-11-27T06:51:09+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
-      "path": "/.config/gh/hosts.yml",
-      "count": 24,
-      "first_seen": "2026-11-06T12:06:20+00:00",
-      "last_seen": "2026-12-04T13:46:37+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -18863,12 +18928,12 @@
       "last_seen": "2026-11-30T20:19:46+00:00"
     },
     {
-      "rule_id": "nov07-config-file",
+      "rule_id": "sensitive-file",
       "method": "GET",
-      "path": "/ws-config.json",
+      "path": "/.env.2",
       "count": 21,
-      "first_seen": "2026-11-06T03:14:01+00:00",
-      "last_seen": "2026-11-30T20:19:47+00:00"
+      "first_seen": "2026-11-06T12:06:07+00:00",
+      "last_seen": "2026-12-07T00:24:14+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -18925,14 +18990,6 @@
       "count": 20,
       "first_seen": "2026-11-06T03:12:44+00:00",
       "last_seen": "2026-11-27T13:48:21+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.env.2",
-      "count": 20,
-      "first_seen": "2026-11-06T12:06:07+00:00",
-      "last_seen": "2026-12-06T21:28:49+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -19261,14 +19318,6 @@
       "count": 17,
       "first_seen": "2026-11-06T03:13:17+00:00",
       "last_seen": "2026-11-27T13:48:24+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
-      "path": "/dump.sql.bak",
-      "count": 17,
-      "first_seen": "2026-11-06T03:14:39+00:00",
-      "last_seen": "2026-11-27T13:48:34+00:00"
     },
     {
       "rule_id": "web-lfi",
@@ -21802,12 +21851,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 144895,
+    "web_bodies_skipped": 144898,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 779
+    "pending_indicators": 801
   }
 }
