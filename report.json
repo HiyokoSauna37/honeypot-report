@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-09T03:04:48+00:00",
+  "generated_utc": "2026-12-09T04:05:24+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7401,18 +7401,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 796249,
+    "classified_requests": 796266,
     "iot_requests": 1851,
     "unclassified_requests": 6363,
-    "routine_requests": 36361,
-    "excluded_checks": 8820
+    "routine_requests": 36381,
+    "excluded_checks": 8832
   },
   "counts": {
-    "commands": 2179635,
-    "login_attempts": 3240114,
-    "login_successes": 243744,
-    "ssh_connections": 3633406,
-    "web_requests": 840824
+    "commands": 2179799,
+    "login_attempts": 3246138,
+    "login_successes": 244216,
+    "ssh_connections": 3644550,
+    "web_requests": 840861
   },
   "daily": [
     {
@@ -7627,8 +7627,8 @@
     },
     {
       "date": "2026-12-09",
-      "ssh_connections": 164474,
-      "web_requests": 4989
+      "ssh_connections": 175618,
+      "web_requests": 5026
     }
   ],
   "http_requests": [
@@ -7636,9 +7636,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 15104,
+      "count": 15115,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-09T02:18:23+00:00"
+      "last_seen": "2026-12-09T03:23:59+00:00"
     },
     {
       "method": "GET",
@@ -7668,9 +7668,9 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 1183,
+      "count": 1184,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-08T23:23:58+00:00"
+      "last_seen": "2026-12-09T02:49:05+00:00"
     },
     {
       "method": "GET",
@@ -7692,9 +7692,9 @@
       "method": "CONNECT",
       "path": "/",
       "status": 405,
-      "count": 856,
+      "count": 858,
       "first_seen": "2026-10-28T19:40:48+00:00",
-      "last_seen": "2026-12-08T22:35:10+00:00"
+      "last_seen": "2026-12-09T03:27:51+00:00"
     },
     {
       "method": "GET",
@@ -8522,6 +8522,14 @@
     },
     {
       "method": "GET",
+      "path": "/dns-query?param=[REDACTED]",
+      "status": 404,
+      "count": 56,
+      "first_seen": "2026-11-07T00:27:21+00:00",
+      "last_seen": "2026-12-09T03:00:42+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/environment",
       "status": 429,
       "count": 56,
@@ -8599,14 +8607,6 @@
       "count": 50,
       "first_seen": "2026-10-31T02:44:50+00:00",
       "last_seen": "2026-12-08T09:43:07+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/dns-query?param=[REDACTED]",
-      "status": 404,
-      "count": 50,
-      "first_seen": "2026-11-07T00:27:21+00:00",
-      "last_seen": "2026-12-02T12:57:12+00:00"
     },
     {
       "method": "GET",
@@ -14742,9 +14742,9 @@
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 5045,
+      "count": 5052,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-09T01:53:52+00:00"
+      "last_seen": "2026-12-09T03:27:51+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -14870,9 +14870,9 @@
       "rule_id": "traffic-json-config",
       "method": "GET",
       "path": "/config.json",
-      "count": 1032,
+      "count": 1033,
       "first_seen": "2026-10-29T12:45:48+00:00",
-      "last_seen": "2026-12-09T01:06:34+00:00"
+      "last_seen": "2026-12-09T02:59:45+00:00"
     },
     {
       "rule_id": "hikvision-probe",
@@ -15126,9 +15126,9 @@
       "rule_id": "nov01-site-navigation",
       "method": "GET",
       "path": "/assets/site.js?param=[REDACTED]",
-      "count": 608,
+      "count": 609,
       "first_seen": "2026-11-01T13:48:45+00:00",
-      "last_seen": "2026-12-09T00:58:53+00:00"
+      "last_seen": "2026-12-09T02:59:45+00:00"
     },
     {
       "rule_id": "nov05-wordpress-author-probe",
@@ -17259,6 +17259,14 @@
       "last_seen": "2026-12-08T12:47:49+00:00"
     },
     {
+      "rule_id": "nov08-doh-query",
+      "method": "GET",
+      "path": "/dns-query?param=[REDACTED]",
+      "count": 64,
+      "first_seen": "2026-11-07T00:27:21+00:00",
+      "last_seen": "2026-12-09T03:00:42+00:00"
+    },
+    {
       "rule_id": "nov03-api-schema-probe",
       "method": "GET",
       "path": "/swagger-ui.html",
@@ -17329,14 +17337,6 @@
       "count": 58,
       "first_seen": "2026-11-02T04:00:59+00:00",
       "last_seen": "2026-12-08T09:44:35+00:00"
-    },
-    {
-      "rule_id": "nov08-doh-query",
-      "method": "GET",
-      "path": "/dns-query?param=[REDACTED]",
-      "count": 58,
-      "first_seen": "2026-11-07T00:27:21+00:00",
-      "last_seen": "2026-12-02T12:57:12+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -21806,7 +21806,7 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 150447,
+    "web_bodies_skipped": 150444,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
