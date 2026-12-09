@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-09T12:04:14+00:00",
+  "generated_utc": "2026-12-09T13:04:07+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7401,18 +7401,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 801502,
+    "classified_requests": 801647,
     "iot_requests": 1857,
-    "unclassified_requests": 6994,
-    "routine_requests": 36624,
-    "excluded_checks": 8933
+    "unclassified_requests": 6996,
+    "routine_requests": 36636,
+    "excluded_checks": 8946
   },
   "counts": {
-    "commands": 2181148,
-    "login_attempts": 3290297,
-    "login_successes": 248054,
-    "ssh_connections": 3724560,
-    "web_requests": 846977
+    "commands": 2181269,
+    "login_attempts": 3295830,
+    "login_successes": 248472,
+    "ssh_connections": 3734501,
+    "web_requests": 847136
   },
   "daily": [
     {
@@ -7627,8 +7627,8 @@
     },
     {
       "date": "2026-12-09",
-      "ssh_connections": 255628,
-      "web_requests": 11142
+      "ssh_connections": 265569,
+      "web_requests": 11301
     }
   ],
   "http_requests": [
@@ -7636,9 +7636,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 15222,
+      "count": 15231,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-09T11:21:56+00:00"
+      "last_seen": "2026-12-09T12:27:54+00:00"
     },
     {
       "method": "GET",
@@ -7681,20 +7681,20 @@
       "last_seen": "2026-12-04T09:05:35+00:00"
     },
     {
+      "method": "CONNECT",
+      "path": "/",
+      "status": 405,
+      "count": 871,
+      "first_seen": "2026-10-28T19:40:48+00:00",
+      "last_seen": "2026-12-09T11:44:21+00:00"
+    },
+    {
       "method": "GET",
       "path": "/",
       "status": 502,
       "count": 870,
       "first_seen": "2026-11-12T13:28:48+00:00",
       "last_seen": "2026-11-29T08:22:42+00:00"
-    },
-    {
-      "method": "CONNECT",
-      "path": "/",
-      "status": 405,
-      "count": 869,
-      "first_seen": "2026-10-28T19:40:48+00:00",
-      "last_seen": "2026-12-09T11:28:36+00:00"
     },
     {
       "method": "GET",
@@ -14734,9 +14734,9 @@
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 5099,
+      "count": 5100,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-09T11:14:21+00:00"
+      "last_seen": "2026-12-09T11:46:58+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -14811,6 +14811,14 @@
       "last_seen": "2026-11-12T04:28:47+00:00"
     },
     {
+      "rule_id": "traffic-empty-target",
+      "method": "GET",
+      "path": "",
+      "count": 1397,
+      "first_seen": "2026-10-31T02:44:28+00:00",
+      "last_seen": "2026-12-09T12:01:57+00:00"
+    },
+    {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/HEAD",
@@ -14825,14 +14833,6 @@
       "count": 1396,
       "first_seen": "2026-10-29T15:44:08+00:00",
       "last_seen": "2026-12-09T08:37:22+00:00"
-    },
-    {
-      "rule_id": "traffic-empty-target",
-      "method": "GET",
-      "path": "",
-      "count": 1328,
-      "first_seen": "2026-10-31T02:44:28+00:00",
-      "last_seen": "2026-12-09T11:30:23+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -16043,20 +16043,20 @@
       "last_seen": "2026-12-09T10:09:27+00:00"
     },
     {
+      "rule_id": "review-registry-catalog",
+      "method": "GET",
+      "path": "/v2/_catalog",
+      "count": 278,
+      "first_seen": "2026-10-29T15:44:41+00:00",
+      "last_seen": "2026-12-09T11:36:50+00:00"
+    },
+    {
       "rule_id": "review-debug-endpoint",
       "method": "GET",
       "path": "/trace.axd",
       "count": 278,
       "first_seen": "2026-10-29T15:45:00+00:00",
       "last_seen": "2026-12-07T14:26:44+00:00"
-    },
-    {
-      "rule_id": "review-registry-catalog",
-      "method": "GET",
-      "path": "/v2/_catalog",
-      "count": 277,
-      "first_seen": "2026-10-29T15:44:41+00:00",
-      "last_seen": "2026-12-07T14:26:08+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -21790,12 +21790,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 131188,
+    "web_bodies_skipped": 121375,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 2233
+    "pending_indicators": 2249
   }
 }
