@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-10T01:02:51+00:00",
+  "generated_utc": "2026-12-10T02:02:47+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7413,18 +7413,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 803594,
+    "classified_requests": 803603,
     "iot_requests": 1862,
-    "unclassified_requests": 7128,
-    "routine_requests": 36917,
-    "excluded_checks": 9097
+    "unclassified_requests": 7130,
+    "routine_requests": 36930,
+    "excluded_checks": 9110
   },
   "counts": {
-    "commands": 2183374,
-    "login_attempts": 3342414,
-    "login_successes": 252536,
-    "ssh_connections": 3818642,
-    "web_requests": 849501
+    "commands": 2183537,
+    "login_attempts": 3344586,
+    "login_successes": 252800,
+    "ssh_connections": 3822494,
+    "web_requests": 849525
   },
   "daily": [
     {
@@ -7644,8 +7644,8 @@
     },
     {
       "date": "2026-12-10",
-      "ssh_connections": 60682,
-      "web_requests": 2243
+      "ssh_connections": 64534,
+      "web_requests": 2267
     }
   ],
   "http_requests": [
@@ -7653,9 +7653,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 15360,
+      "count": 15368,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-10T00:22:28+00:00"
+      "last_seen": "2026-12-10T01:25:43+00:00"
     },
     {
       "method": "GET",
@@ -7685,9 +7685,9 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 1201,
+      "count": 1202,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-09T22:10:17+00:00"
+      "last_seen": "2026-12-10T01:16:12+00:00"
     },
     {
       "method": "CONNECT",
@@ -8131,6 +8131,14 @@
     },
     {
       "method": "GET",
+      "path": "/api/health",
+      "status": 200,
+      "count": 66,
+      "first_seen": "2026-11-17T01:33:50+00:00",
+      "last_seen": "2026-12-10T01:20:34+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/cdn-cgi/trace",
       "status": 404,
       "count": 65,
@@ -8144,14 +8152,6 @@
       "count": 65,
       "first_seen": "2026-11-04T09:27:22+00:00",
       "last_seen": "2026-12-07T15:01:33+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/api/health",
-      "status": 200,
-      "count": 65,
-      "first_seen": "2026-11-17T01:33:50+00:00",
-      "last_seen": "2026-12-10T00:22:28+00:00"
     },
     {
       "method": "GET",
@@ -14751,9 +14751,9 @@
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 5173,
+      "count": 5179,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-10T00:05:32+00:00"
+      "last_seen": "2026-12-10T01:25:07+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -16068,20 +16068,20 @@
       "last_seen": "2026-12-09T16:28:05+00:00"
     },
     {
+      "rule_id": "review-registry-catalog",
+      "method": "GET",
+      "path": "/v2/_catalog",
+      "count": 279,
+      "first_seen": "2026-10-29T15:44:41+00:00",
+      "last_seen": "2026-12-10T00:31:18+00:00"
+    },
+    {
       "rule_id": "review-file-exposure",
       "method": "GET",
       "path": "/dump.sql",
       "count": 278,
       "first_seen": "2026-10-29T15:44:09+00:00",
       "last_seen": "2026-12-09T21:29:13+00:00"
-    },
-    {
-      "rule_id": "review-registry-catalog",
-      "method": "GET",
-      "path": "/v2/_catalog",
-      "count": 278,
-      "first_seen": "2026-10-29T15:44:41+00:00",
-      "last_seen": "2026-12-09T11:36:50+00:00"
     },
     {
       "rule_id": "review-file-exposure",
@@ -16708,20 +16708,20 @@
       "last_seen": "2026-12-08T12:47:50+00:00"
     },
     {
+      "rule_id": "nov03-product-fingerprint",
+      "method": "GET",
+      "path": "/api/health",
+      "count": 91,
+      "first_seen": "2026-11-06T16:45:38+00:00",
+      "last_seen": "2026-12-10T01:20:34+00:00"
+    },
+    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/credentials.yaml",
       "count": 90,
       "first_seen": "2026-11-06T03:14:27+00:00",
       "last_seen": "2026-12-09T01:06:49+00:00"
-    },
-    {
-      "rule_id": "nov03-product-fingerprint",
-      "method": "GET",
-      "path": "/api/health",
-      "count": 90,
-      "first_seen": "2026-11-06T16:45:38+00:00",
-      "last_seen": "2026-12-10T00:22:28+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -21807,12 +21807,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 91970,
+    "web_bodies_skipped": 91962,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 2297
+    "pending_indicators": 2299
   }
 }
