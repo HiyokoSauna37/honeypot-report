@@ -221,7 +221,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-10T21:01:12+00:00",
+  "generated_utc": "2026-12-10T22:01:42+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7413,18 +7413,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 806916,
-    "iot_requests": 1879,
-    "unclassified_requests": 7960,
-    "routine_requests": 37563,
-    "excluded_checks": 9349
+    "classified_requests": 807169,
+    "iot_requests": 1880,
+    "unclassified_requests": 8066,
+    "routine_requests": 37596,
+    "excluded_checks": 9362
   },
   "counts": {
-    "commands": 2186750,
-    "login_attempts": 3383991,
-    "login_successes": 257827,
-    "ssh_connections": 3893352,
-    "web_requests": 854318
+    "commands": 2186889,
+    "login_attempts": 3385931,
+    "login_successes": 258073,
+    "ssh_connections": 3896801,
+    "web_requests": 854711
   },
   "daily": [
     {
@@ -7649,8 +7649,8 @@
     },
     {
       "date": "2026-12-11",
-      "ssh_connections": 18549,
-      "web_requests": 302
+      "ssh_connections": 21998,
+      "web_requests": 695
     }
   ],
   "http_requests": [
@@ -7658,9 +7658,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 15628,
+      "count": 15643,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-10T20:22:14+00:00"
+      "last_seen": "2026-12-10T21:22:06+00:00"
     },
     {
       "method": "GET",
@@ -7690,9 +7690,9 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 1212,
+      "count": 1213,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-10T20:00:34+00:00"
+      "last_seen": "2026-12-10T21:28:13+00:00"
     },
     {
       "method": "CONNECT",
@@ -10480,6 +10480,14 @@
     },
     {
       "method": "GET",
+      "path": "//backend/.env",
+      "status": 404,
+      "count": 23,
+      "first_seen": "2026-11-09T15:06:32+00:00",
+      "last_seen": "2026-12-10T21:21:35+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/application.log",
       "status": 429,
       "count": 23,
@@ -10709,14 +10717,6 @@
       "count": 22,
       "first_seen": "2026-11-09T12:16:11+00:00",
       "last_seen": "2026-12-09T04:01:32+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "//backend/.env",
-      "status": 404,
-      "count": 22,
-      "first_seen": "2026-11-09T15:06:32+00:00",
-      "last_seen": "2026-12-10T09:06:56+00:00"
     },
     {
       "method": "GET",
@@ -14740,9 +14740,9 @@
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 5284,
+      "count": 5292,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-10T20:24:49+00:00"
+      "last_seen": "2026-12-10T21:21:17+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -18825,6 +18825,14 @@
       "last_seen": "2026-12-07T10:19:48+00:00"
     },
     {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "//backend/.env",
+      "count": 26,
+      "first_seen": "2026-11-09T15:06:32+00:00",
+      "last_seen": "2026-12-10T21:21:35+00:00"
+    },
+    {
       "rule_id": "nov07-config-file",
       "method": "GET",
       "path": "/.htpasswd.bak",
@@ -18967,14 +18975,6 @@
       "count": 24,
       "first_seen": "2026-11-06T03:10:38+00:00",
       "last_seen": "2026-11-28T05:27:37+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "//backend/.env",
-      "count": 24,
-      "first_seen": "2026-11-09T15:06:32+00:00",
-      "last_seen": "2026-12-10T09:06:57+00:00"
     },
     {
       "rule_id": "nov07-config-file",
@@ -21780,12 +21780,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 81926,
+    "web_bodies_skipped": 81906,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 2872
+    "pending_indicators": 2873
   }
 }
