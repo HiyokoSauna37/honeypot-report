@@ -233,7 +233,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-14T14:59:48+00:00",
+  "generated_utc": "2026-12-14T15:59:29+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7163,7 +7163,7 @@
           "content_encoding": "",
           "body_format": "unavailable",
           "body_fields": [],
-          "count": 16,
+          "count": 15,
           "first_seen": "2026-12-10T01:43:18+00:00",
           "last_seen": "2026-12-10T01:45:44+00:00"
         },
@@ -7277,6 +7277,88 @@
           "count": 7,
           "first_seen": "2026-12-10T01:43:20+00:00",
           "last_seen": "2026-12-10T01:45:30+00:00"
+        },
+        {
+          "method": "POST",
+          "path": "/?param=[REDACTED]&param=[REDACTED]&param=[REDACTED]",
+          "query": [
+            {
+              "name": "rest_route",
+              "value": "/batch/v1"
+            },
+            {
+              "name": "param",
+              "value": "[REDACTED]"
+            },
+            {
+              "name": "param",
+              "value": "[REDACTED]"
+            }
+          ],
+          "status": 405,
+          "content_encoding": "",
+          "body_format": "json",
+          "body_fields": [
+            {
+              "name": "requests[0].method",
+              "value": "POST"
+            },
+            {
+              "name": "requests[0].path",
+              "value": "///"
+            },
+            {
+              "name": "requests[1].method",
+              "value": "POST"
+            },
+            {
+              "name": "requests[1].path",
+              "value": "[REDACTED]"
+            },
+            {
+              "name": "requests[2].method",
+              "value": "POST"
+            },
+            {
+              "name": "requests[2].path",
+              "value": "/wp/v2/posts"
+            },
+            {
+              "name": "requests[2].body.requests[0].method",
+              "value": "POST"
+            },
+            {
+              "name": "requests[2].body.requests[0].path",
+              "value": "///"
+            },
+            {
+              "name": "requests[2].body.requests[1].method",
+              "value": "GET"
+            },
+            {
+              "name": "requests[2].body.requests[1].path",
+              "value": "/wp/v2/posts"
+            },
+            {
+              "name": "requests[2].body.requests[1].path.query.author_exclude",
+              "value": "[REDACTED]"
+            },
+            {
+              "name": "requests[3].method",
+              "value": "POST"
+            },
+            {
+              "name": "requests[3].path",
+              "value": "/batch/v1"
+            },
+            {
+              "name": "requests[3].body.requests",
+              "value": "[]"
+            }
+          ],
+          "count": 1,
+          "first_seen": "2026-12-10T01:43:55+00:00",
+          "last_seen": "2026-12-10T01:43:55+00:00"
         }
       ],
       "unlisted_requests": 0
@@ -7725,18 +7807,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 864633,
-    "iot_requests": 1941,
-    "unclassified_requests": 2054,
-    "routine_requests": 41410,
-    "excluded_checks": 10489
+    "classified_requests": 864641,
+    "iot_requests": 1944,
+    "unclassified_requests": 2055,
+    "routine_requests": 41431,
+    "excluded_checks": 10501
   },
   "counts": {
-    "commands": 2232309,
-    "login_attempts": 3562928,
-    "login_successes": 278784,
-    "ssh_connections": 4132484,
-    "web_requests": 910038
+    "commands": 2236573,
+    "login_attempts": 3575044,
+    "login_successes": 279345,
+    "ssh_connections": 4144625,
+    "web_requests": 910071
   },
   "daily": [
     {
@@ -7976,8 +8058,13 @@
     },
     {
       "date": "2026-12-14",
-      "ssh_connections": 101963,
-      "web_requests": 17312
+      "ssh_connections": 108162,
+      "web_requests": 17336
+    },
+    {
+      "date": "2026-12-15",
+      "ssh_connections": 5942,
+      "web_requests": 9
     }
   ],
   "http_requests": [
@@ -7985,9 +8072,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 17324,
+      "count": 17335,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-14T14:25:46+00:00"
+      "last_seen": "2026-12-14T15:22:30+00:00"
     },
     {
       "method": "GET",
@@ -8017,17 +8104,17 @@
       "method": "GET",
       "path": "/",
       "status": 400,
-      "count": 1285,
+      "count": 1286,
       "first_seen": "2026-10-28T16:46:40+00:00",
-      "last_seen": "2026-12-14T13:44:42+00:00"
+      "last_seen": "2026-12-14T14:42:27+00:00"
     },
     {
       "method": "CONNECT",
       "path": "/",
       "status": 405,
-      "count": 990,
+      "count": 991,
       "first_seen": "2026-10-28T19:40:48+00:00",
-      "last_seen": "2026-12-14T12:50:39+00:00"
+      "last_seen": "2026-12-14T14:44:51+00:00"
     },
     {
       "method": "GET",
@@ -8065,9 +8152,9 @@
       "method": "GET",
       "path": "/assets/site.css?param=[REDACTED]",
       "status": 200,
-      "count": 411,
+      "count": 412,
       "first_seen": "2026-10-30T00:52:18+00:00",
-      "last_seen": "2026-12-14T13:46:59+00:00"
+      "last_seen": "2026-12-14T14:46:15+00:00"
     },
     {
       "method": "OPTIONS",
@@ -8081,9 +8168,9 @@
       "method": "GET",
       "path": "/assets/alderline.css?param=[REDACTED]",
       "status": 200,
-      "count": 396,
+      "count": 397,
       "first_seen": "2026-11-01T13:50:20+00:00",
-      "last_seen": "2026-12-14T13:47:10+00:00"
+      "last_seen": "2026-12-14T14:46:20+00:00"
     },
     {
       "method": "POST",
@@ -11415,6 +11502,14 @@
     },
     {
       "method": "GET",
+      "path": "/dana-na/auth/url_default/welcome.cgi",
+      "status": 404,
+      "count": 23,
+      "first_seen": "2026-11-03T20:31:30+00:00",
+      "last_seen": "2026-12-14T15:10:56+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/admin/includes/general.js",
       "status": 404,
       "count": 23,
@@ -11948,14 +12043,6 @@
       "count": 21,
       "first_seen": "2026-10-28T21:27:06+00:00",
       "last_seen": "2026-12-09T16:28:15+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/socket.io/?param=[REDACTED]&param=[REDACTED]",
-      "status": 404,
-      "count": 21,
-      "first_seen": "2026-10-31T03:32:29+00:00",
-      "last_seen": "2026-12-13T01:53:06+00:00"
     },
     {
       "method": "POST",
@@ -15283,9 +15370,9 @@
       "rule_id": "traffic-json-config",
       "method": "GET",
       "path": "/config.json",
-      "count": 1165,
+      "count": 1166,
       "first_seen": "2026-10-29T12:45:48+00:00",
-      "last_seen": "2026-12-14T14:00:55+00:00"
+      "last_seen": "2026-12-14T14:32:17+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -15315,9 +15402,9 @@
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/phpinfo.php",
-      "count": 980,
+      "count": 981,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-14T14:00:46+00:00"
+      "last_seen": "2026-12-14T14:45:53+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -15475,9 +15562,9 @@
       "rule_id": "nov01-site-navigation",
       "method": "GET",
       "path": "/assets/site.js?param=[REDACTED]",
-      "count": 730,
+      "count": 732,
       "first_seen": "2026-11-01T13:48:45+00:00",
-      "last_seen": "2026-12-14T14:00:42+00:00"
+      "last_seen": "2026-12-14T14:46:10+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -16019,9 +16106,9 @@
       "rule_id": "nov01-site-navigation",
       "method": "GET",
       "path": "/assets/alderline.css?param=[REDACTED]",
-      "count": 395,
+      "count": 396,
       "first_seen": "2026-11-01T13:50:20+00:00",
-      "last_seen": "2026-12-14T13:47:10+00:00"
+      "last_seen": "2026-12-14T14:46:20+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16030,6 +16117,14 @@
       "count": 393,
       "first_seen": "2026-10-29T22:08:22+00:00",
       "last_seen": "2026-12-14T14:00:55+00:00"
+    },
+    {
+      "rule_id": "nov01-site-navigation",
+      "method": "GET",
+      "path": "/assets/site.css?param=[REDACTED]",
+      "count": 392,
+      "first_seen": "2026-11-01T13:50:20+00:00",
+      "last_seen": "2026-12-14T14:46:15+00:00"
     },
     {
       "rule_id": "oct30-repository",
@@ -16054,14 +16149,6 @@
       "count": 391,
       "first_seen": "2026-10-29T22:09:07+00:00",
       "last_seen": "2026-12-14T12:25:01+00:00"
-    },
-    {
-      "rule_id": "nov01-site-navigation",
-      "method": "GET",
-      "path": "/assets/site.css?param=[REDACTED]",
-      "count": 391,
-      "first_seen": "2026-11-01T13:50:20+00:00",
-      "last_seen": "2026-12-14T13:46:59+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -19328,6 +19415,14 @@
       "last_seen": "2026-12-06T02:41:34+00:00"
     },
     {
+      "rule_id": "nov03-product-fingerprint",
+      "method": "GET",
+      "path": "/dana-na/auth/url_default/welcome.cgi",
+      "count": 34,
+      "first_seen": "2026-11-03T20:31:30+00:00",
+      "last_seen": "2026-12-14T15:10:56+00:00"
+    },
+    {
       "rule_id": "nov07-client-assets",
       "method": "GET",
       "path": "/_nuxt/manifest.json",
@@ -19638,14 +19733,6 @@
       "count": 28,
       "first_seen": "2026-11-13T00:18:07+00:00",
       "last_seen": "2026-12-14T14:00:58+00:00"
-    },
-    {
-      "rule_id": "review-socketio-handshake",
-      "method": "GET",
-      "path": "/socket.io/?param=[REDACTED]&param=[REDACTED]",
-      "count": 27,
-      "first_seen": "2026-10-31T03:32:29+00:00",
-      "last_seen": "2026-12-13T01:53:06+00:00"
     },
     {
       "rule_id": "nov02-php-script-probe",
@@ -22267,12 +22354,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 40319,
+    "web_bodies_skipped": 40304,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 227
+    "pending_indicators": 228
   }
 }
