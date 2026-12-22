@@ -1,7 +1,7 @@
 {
   "schema_version": 13,
   "shell_watch": {
-    "matched_requests": 6266,
+    "matched_requests": 6272,
     "cases": {
       "ruby2shell": {
         "name": "Ruby2Shell",
@@ -202,10 +202,10 @@
         "reference": "https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-52p2-r8wf-jcrf",
         "mode": "signal",
         "criteria": "\u6a19\u6e96\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3078\u306e POST \u3092\u96c6\u8a08\u3002\u672c\u6587\u306e\u30e6\u30fc\u30b6\u30fc\u540d\u306b id\u30fbname \u5c5e\u6027\u4ed8\u304d\u306e HTML \u8981\u7d20\u304c\u3042\u308b\u5165\u529b\u306f\u8981\u8abf\u67fb\u3002\u53cd\u6620\u30fb\u5b9f\u884c\u306f\u672a\u78ba\u8a8d\u3067\u3059\u3002",
-        "surface_requests": 6234,
+        "surface_requests": 6240,
         "indicator_requests": 7,
         "first_seen": "2026-11-04T15:32:32+00:00",
-        "last_seen": "2026-12-22T11:57:27+00:00"
+        "last_seen": "2026-12-22T13:14:30+00:00"
       },
       "kindarails2shell": {
         "name": "KindaRails2Shell",
@@ -233,7 +233,7 @@
       }
     }
   },
-  "generated_utc": "2026-12-22T13:09:28+00:00",
+  "generated_utc": "2026-12-22T14:11:26+00:00",
   "daily_timezone": "Asia/Tokyo",
   "engagement": {
     "started_utc": "2026-10-28T15:26:30+00:00",
@@ -7926,18 +7926,18 @@
     "started_utc": "2026-10-28T11:48:35+00:00"
   },
   "web_summary": {
-    "classified_requests": 977973,
+    "classified_requests": 978071,
     "iot_requests": 2140,
-    "unclassified_requests": 4258,
-    "routine_requests": 52941,
-    "excluded_checks": 12903
+    "unclassified_requests": 4268,
+    "routine_requests": 52970,
+    "excluded_checks": 12916
   },
   "counts": {
-    "commands": 2666264,
-    "login_attempts": 4207321,
-    "login_successes": 352179,
-    "ssh_connections": 4858164,
-    "web_requests": 1037312
+    "commands": 2692965,
+    "login_attempts": 4221383,
+    "login_successes": 354788,
+    "ssh_connections": 4872353,
+    "web_requests": 1037449
   },
   "daily": [
     {
@@ -8217,8 +8217,8 @@
     },
     {
       "date": "2026-12-22",
-      "ssh_connections": 219781,
-      "web_requests": 13951
+      "ssh_connections": 233970,
+      "web_requests": 14088
     }
   ],
   "http_requests": [
@@ -8226,9 +8226,9 @@
       "method": "GET",
       "path": "/",
       "status": 200,
-      "count": 21338,
+      "count": 21350,
       "first_seen": "2026-10-28T12:03:41+00:00",
-      "last_seen": "2026-12-22T12:29:12+00:00"
+      "last_seen": "2026-12-22T13:25:30+00:00"
     },
     {
       "method": "GET",
@@ -8242,9 +8242,9 @@
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
       "status": 404,
-      "count": 3120,
+      "count": 3123,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-22T11:57:28+00:00"
+      "last_seen": "2026-12-22T13:14:31+00:00"
     },
     {
       "method": "POST",
@@ -9552,6 +9552,14 @@
     },
     {
       "method": "GET",
+      "path": "/.config/rclone/rclone.conf",
+      "status": 404,
+      "count": 56,
+      "first_seen": "2026-11-17T19:27:32+00:00",
+      "last_seen": "2026-12-22T12:43:15+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/telescope",
       "status": 404,
       "count": 55,
@@ -9565,14 +9573,6 @@
       "count": 55,
       "first_seen": "2026-11-05T06:32:37+00:00",
       "last_seen": "2026-12-21T07:01:14+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/.config/rclone/rclone.conf",
-      "status": 404,
-      "count": 55,
-      "first_seen": "2026-11-17T19:27:32+00:00",
-      "last_seen": "2026-12-22T10:32:34+00:00"
     },
     {
       "method": "GET",
@@ -9704,6 +9704,14 @@
     },
     {
       "method": "GET",
+      "path": "/backup.env",
+      "status": 404,
+      "count": 51,
+      "first_seen": "2026-11-23T18:14:13+00:00",
+      "last_seen": "2026-12-22T12:43:18+00:00"
+    },
+    {
+      "method": "GET",
       "path": "/config.env",
       "status": 404,
       "count": 50,
@@ -9741,14 +9749,6 @@
       "count": 50,
       "first_seen": "2026-11-09T17:11:19+00:00",
       "last_seen": "2026-12-21T18:12:42+00:00"
-    },
-    {
-      "method": "GET",
-      "path": "/backup.env",
-      "status": 404,
-      "count": 50,
-      "first_seen": "2026-11-23T18:14:13+00:00",
-      "last_seen": "2026-12-22T10:32:37+00:00"
     },
     {
       "method": "GET",
@@ -15300,25 +15300,25 @@
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/xmlrpc.php",
-      "count": 634198,
+      "count": 634201,
       "first_seen": "2026-10-29T19:45:21+00:00",
-      "last_seen": "2026-12-22T11:57:31+00:00"
+      "last_seen": "2026-12-22T13:14:36+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
       "method": "",
       "path": "",
-      "count": 7453,
+      "count": 7460,
       "first_seen": "2026-10-28T12:00:02+00:00",
-      "last_seen": "2026-12-22T11:59:27+00:00"
+      "last_seen": "2026-12-22T13:25:25+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "POST",
       "path": "/wp-login.php",
-      "count": 6241,
+      "count": 6247,
       "first_seen": "2026-11-04T15:32:32+00:00",
-      "last_seen": "2026-12-22T11:57:27+00:00"
+      "last_seen": "2026-12-22T13:14:30+00:00"
     },
     {
       "rule_id": "dec06-acymailing-entity-sqli",
@@ -15348,33 +15348,33 @@
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-json/wp/v2/users/me",
-      "count": 3143,
+      "count": 3146,
       "first_seen": "2026-11-04T09:27:37+00:00",
-      "last_seen": "2026-12-22T11:57:28+00:00"
+      "last_seen": "2026-12-22T13:14:31+00:00"
     },
     {
       "rule_id": "wordpress-probe",
       "method": "GET",
       "path": "/wp-login.php",
-      "count": 3119,
+      "count": 3122,
       "first_seen": "2026-10-29T16:51:16+00:00",
-      "last_seen": "2026-12-22T11:57:26+00:00"
+      "last_seen": "2026-12-22T13:14:29+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/config",
-      "count": 3074,
+      "count": 3075,
       "first_seen": "2026-10-28T18:07:13+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/config",
-      "count": 3074,
+      "count": 3075,
       "first_seen": "2026-10-28T18:07:13+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "traffic-empty-target",
@@ -15396,17 +15396,17 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1899,
+      "count": 1901,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/HEAD",
-      "count": 1899,
+      "count": 1901,
       "first_seen": "2026-10-29T15:44:08+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-product-probe",
@@ -15468,17 +15468,17 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.env.backup",
-      "count": 1286,
+      "count": 1287,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-22T11:17:10+00:00"
+      "last_seen": "2026-12-22T12:43:19+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.env.backup",
-      "count": 1286,
+      "count": 1287,
       "first_seen": "2026-10-28T22:47:29+00:00",
-      "last_seen": "2026-12-22T11:17:10+00:00"
+      "last_seen": "2026-12-22T12:43:19+00:00"
     },
     {
       "rule_id": "web-exposure",
@@ -15628,25 +15628,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 915,
+      "count": 916,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 915,
+      "count": 916,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/logs/HEAD",
-      "count": 915,
+      "count": 916,
       "first_seen": "2026-10-29T22:09:03+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15809,36 +15809,36 @@
       "last_seen": "2026-12-22T11:17:11+00:00"
     },
     {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/packed-refs",
+      "count": 731,
+      "first_seen": "2026-10-29T22:09:06+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/packed-refs",
+      "count": 731,
+      "first_seen": "2026-10-29T22:09:06+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/packed-refs",
+      "count": 731,
+      "first_seen": "2026-10-29T22:09:06+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/appsettings.json",
       "count": 730,
       "first_seen": "2026-10-29T16:46:24+00:00",
       "last_seen": "2026-12-22T11:17:11+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/packed-refs",
-      "count": 730,
-      "first_seen": "2026-10-29T22:09:06+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/packed-refs",
-      "count": 730,
-      "first_seen": "2026-10-29T22:09:06+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/packed-refs",
-      "count": 730,
-      "first_seen": "2026-10-29T22:09:06+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -15892,17 +15892,17 @@
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/index",
-      "count": 689,
+      "count": 690,
       "first_seen": "2026-10-29T22:09:28+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/index",
-      "count": 689,
+      "count": 690,
       "first_seen": "2026-10-29T22:09:28+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "review-discovery-page",
@@ -15916,25 +15916,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/refs/heads/main",
-      "count": 677,
+      "count": 678,
       "first_seen": "2026-10-29T22:09:01+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/refs/heads/main",
-      "count": 677,
+      "count": 678,
       "first_seen": "2026-10-29T22:09:01+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/refs/heads/main",
-      "count": 677,
+      "count": 678,
       "first_seen": "2026-10-29T22:09:01+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "review-file-exposure",
@@ -16020,25 +16020,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/COMMIT_EDITMSG",
-      "count": 600,
+      "count": 601,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/COMMIT_EDITMSG",
-      "count": 600,
+      "count": 601,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/COMMIT_EDITMSG",
-      "count": 600,
+      "count": 601,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "review-debug-endpoint",
@@ -16052,25 +16052,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/objects/info/packs",
-      "count": 550,
+      "count": 551,
       "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/objects/info/packs",
-      "count": 550,
+      "count": 551,
       "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/objects/info/packs",
-      "count": 550,
+      "count": 551,
       "first_seen": "2026-10-29T22:09:31+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "review-file-exposure",
@@ -16180,25 +16180,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/logs/refs/heads/main",
-      "count": 483,
+      "count": 484,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/logs/refs/heads/main",
-      "count": 483,
+      "count": 484,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/logs/refs/heads/main",
-      "count": 483,
+      "count": 484,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16212,25 +16212,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/description",
-      "count": 471,
+      "count": 472,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/description",
-      "count": 471,
+      "count": 472,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/description",
-      "count": 471,
+      "count": 472,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "oct30-author-query",
@@ -16244,49 +16244,49 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/info/refs",
-      "count": 468,
+      "count": 469,
       "first_seen": "2026-10-29T22:09:07+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/info/refs",
-      "count": 468,
+      "count": 469,
       "first_seen": "2026-10-29T22:09:07+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/info/refs",
-      "count": 468,
+      "count": 469,
       "first_seen": "2026-10-29T22:09:07+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/FETCH_HEAD",
-      "count": 456,
+      "count": 457,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/FETCH_HEAD",
-      "count": 456,
+      "count": 457,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/FETCH_HEAD",
-      "count": 456,
+      "count": 457,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "review-debug-endpoint",
@@ -16337,6 +16337,30 @@
       "last_seen": "2026-12-22T11:17:11+00:00"
     },
     {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/refs/stash",
+      "count": 443,
+      "first_seen": "2026-10-29T22:09:27+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/refs/stash",
+      "count": 443,
+      "first_seen": "2026-10-29T22:09:27+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/refs/stash",
+      "count": 443,
+      "first_seen": "2026-10-29T22:09:27+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
       "rule_id": "oct30-file-config",
       "method": "GET",
       "path": "/admin/.env",
@@ -16351,30 +16375,6 @@
       "count": 442,
       "first_seen": "2026-10-29T16:46:24+00:00",
       "last_seen": "2026-12-22T11:17:10+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
-      "path": "/.git/refs/stash",
-      "count": 442,
-      "first_seen": "2026-10-29T22:09:27+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/refs/stash",
-      "count": 442,
-      "first_seen": "2026-10-29T22:09:27+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/refs/stash",
-      "count": 442,
-      "first_seen": "2026-10-29T22:09:27+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16412,9 +16412,9 @@
       "rule_id": "oct30-api",
       "method": "GET",
       "path": "/openapi.json",
-      "count": 432,
+      "count": 433,
       "first_seen": "2026-10-31T02:44:08+00:00",
-      "last_seen": "2026-12-22T09:28:02+00:00"
+      "last_seen": "2026-12-22T13:27:13+00:00"
     },
     {
       "rule_id": "sensitive-file",
@@ -16428,25 +16428,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/logs/refs/heads/master",
-      "count": 427,
+      "count": 428,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/logs/refs/heads/master",
-      "count": 427,
+      "count": 428,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/logs/refs/heads/master",
-      "count": 427,
+      "count": 428,
       "first_seen": "2026-10-29T22:09:04+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-rfi",
@@ -16505,6 +16505,30 @@
       "last_seen": "2026-12-22T06:50:55+00:00"
     },
     {
+      "rule_id": "oct30-repository",
+      "method": "GET",
+      "path": "/.git/refs/heads/master",
+      "count": 407,
+      "first_seen": "2026-10-29T22:09:08+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "sensitive-file",
+      "method": "GET",
+      "path": "/.git/refs/heads/master",
+      "count": 407,
+      "first_seen": "2026-10-29T22:09:08+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
+      "rule_id": "web-exposure",
+      "method": "GET",
+      "path": "/.git/refs/heads/master",
+      "count": 407,
+      "first_seen": "2026-10-29T22:09:08+00:00",
+      "last_seen": "2026-12-22T12:34:38+00:00"
+    },
+    {
       "rule_id": "oct30-build",
       "method": "GET",
       "path": "/.gitlab-ci.yml",
@@ -16515,34 +16539,10 @@
     {
       "rule_id": "oct30-repository",
       "method": "GET",
-      "path": "/.git/refs/heads/master",
-      "count": 406,
-      "first_seen": "2026-10-29T22:09:08+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "sensitive-file",
-      "method": "GET",
-      "path": "/.git/refs/heads/master",
-      "count": 406,
-      "first_seen": "2026-10-29T22:09:08+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "web-exposure",
-      "method": "GET",
-      "path": "/.git/refs/heads/master",
-      "count": 406,
-      "first_seen": "2026-10-29T22:09:08+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
-    },
-    {
-      "rule_id": "oct30-repository",
-      "method": "GET",
       "path": "/.gitignore",
-      "count": 404,
+      "count": 405,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16620,25 +16620,25 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/info/exclude",
-      "count": 387,
+      "count": 388,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/info/exclude",
-      "count": 387,
+      "count": 388,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/info/exclude",
-      "count": 387,
+      "count": 388,
       "first_seen": "2026-10-30T09:57:37+00:00",
-      "last_seen": "2026-12-22T12:13:51+00:00"
+      "last_seen": "2026-12-22T12:34:37+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -16796,73 +16796,73 @@
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/refs/heads/production",
-      "count": 356,
+      "count": 357,
       "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/refs/heads/production",
-      "count": 356,
+      "count": 357,
       "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/refs/heads/production",
-      "count": 356,
+      "count": 357,
       "first_seen": "2026-10-29T22:09:11+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/refs/heads/staging",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/refs/heads/staging",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/refs/heads/staging",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-29T22:09:10+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-repository",
       "method": "GET",
       "path": "/.git/ORIG_HEAD",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/.git/ORIG_HEAD",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "web-exposure",
       "method": "GET",
       "path": "/.git/ORIG_HEAD",
-      "count": 354,
+      "count": 355,
       "first_seen": "2026-10-30T09:57:39+00:00",
-      "last_seen": "2026-12-22T12:13:53+00:00"
+      "last_seen": "2026-12-22T12:34:38+00:00"
     },
     {
       "rule_id": "oct30-file-config",
@@ -18321,6 +18321,14 @@
       "last_seen": "2026-12-17T13:48:00+00:00"
     },
     {
+      "rule_id": "nov18-ai-client-config-probe",
+      "method": "GET",
+      "path": "/.config/rclone/rclone.conf",
+      "count": 66,
+      "first_seen": "2026-11-17T19:27:32+00:00",
+      "last_seen": "2026-12-22T12:43:15+00:00"
+    },
+    {
       "rule_id": "sensitive-file",
       "method": "GET",
       "path": "/wordpress/.env",
@@ -18335,14 +18343,6 @@
       "count": 65,
       "first_seen": "2026-11-09T19:25:32+00:00",
       "last_seen": "2026-12-21T18:14:51+00:00"
-    },
-    {
-      "rule_id": "nov18-ai-client-config-probe",
-      "method": "GET",
-      "path": "/.config/rclone/rclone.conf",
-      "count": 65,
-      "first_seen": "2026-11-17T19:27:32+00:00",
-      "last_seen": "2026-12-22T10:32:34+00:00"
     },
     {
       "rule_id": "wordpress-probe",
@@ -18947,6 +18947,14 @@
     {
       "rule_id": "nov07-config-file",
       "method": "GET",
+      "path": "/backup.env",
+      "count": 52,
+      "first_seen": "2026-11-13T00:18:08+00:00",
+      "last_seen": "2026-12-22T12:43:18+00:00"
+    },
+    {
+      "rule_id": "nov07-config-file",
+      "method": "GET",
       "path": "/.anthropic/config.json",
       "count": 52,
       "first_seen": "2026-11-14T02:11:04+00:00",
@@ -18983,14 +18991,6 @@
       "count": 51,
       "first_seen": "2026-11-06T12:06:18+00:00",
       "last_seen": "2026-12-21T09:24:36+00:00"
-    },
-    {
-      "rule_id": "nov07-config-file",
-      "method": "GET",
-      "path": "/backup.env",
-      "count": 51,
-      "first_seen": "2026-11-13T00:18:08+00:00",
-      "last_seen": "2026-12-22T10:32:37+00:00"
     },
     {
       "rule_id": "nov02-php-script-probe",
@@ -22323,12 +22323,12 @@
   ],
   "coverage": {
     "web_bodies_read": 100,
-    "web_bodies_skipped": 55119,
+    "web_bodies_skipped": 55122,
     "manifest_read": true,
     "dionaea_lines_read": 13,
     "invalid_events": 0,
     "rows_limited": true,
     "history_days": 90,
-    "pending_indicators": 658
+    "pending_indicators": 660
   }
 }
